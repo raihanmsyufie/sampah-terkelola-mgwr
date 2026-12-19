@@ -1,0 +1,509 @@
+kode_kemendagri,provinsi,wilayah,jenis,bujur,lintang,jenis_tpa,sampah_terkelola_persen,timbulan_ton_per_hari,bank_sampah_unit_aktif,penduduk_2026,penduduk_miskin_persen,ikk,sanitasi_layak_persen,rata_rata_lama_sekolah,pengeluaran_per_kapita_ribu_rp,pdrb_adhb_2025_miliar_rp,porsi_industri_persen
+11.01,Aceh,Kabupaten Aceh Selatan,Kabupaten,97.4649,3.0781,open dumping,0.55,97.0,0,246901,9.89,102.0,78.42,9.39,9794,8035.17,2.93
+11.02,Aceh,Kabupaten Aceh Tenggara,Kabupaten,97.7369,3.3517,open dumping,28.36,116.0,0,241328,9.78,96.81,66.67,10.54,9352,7230.21,1.72
+11.03,Aceh,Kabupaten Aceh Timur,Kabupaten,97.6398,4.6875,open dumping,0.0,185.0,0,454431,11.24,102.14,75.14,9.14,10519,15720.96,4.68
+11.04,Aceh,Kabupaten Aceh Tengah,Kabupaten,96.9634,4.5635,open dumping,8.76,121.0,0,232425,12.29,105.42,87.91,10.67,12385,11503.56,2.32
+11.05,Aceh,Kabupaten Aceh Barat,Kabupaten,96.1842,4.4337,controlled landfill,63.16,105.0,1,210738,15.5,100.49,92.55,10.28,11300,14828.76,1.74
+11.06,Aceh,Kabupaten Aceh Besar,Kabupaten,95.5,5.3427,open dumping,1.9,149.0,7,439753,11.05,98.8,90.81,11.01,11335,19555.16,2.41
+11.07,Aceh,Kabupaten Pidie,Kabupaten,95.9377,5.125,open dumping,12.34,181.0,2,461254,16.46,95.3,57.03,9.45,12036,15561.75,2.74
+11.08,Aceh,Kabupaten Aceh Utara,Kabupaten,97.1634,5.0044,open dumping,4.73,253.0,0,645802,14.27,105.71,84.96,9.7,9999,30809.53,7.3
+11.10,Aceh,Kabupaten Aceh Singkil,Kabupaten,97.9393,2.354,open dumping,4.35,55.0,1,140432,17.07,99.27,67.35,9.09,10528,3744.49,6.46
+11.11,Aceh,Kabupaten Bireuen,Kabupaten,96.5927,5.0614,open dumping,33.45,181.0,15,470358,10.3,105.6,89.96,10.11,10602,19823.76,1.3
+11.12,Aceh,Kabupaten Aceh Barat Daya,Kabupaten,96.85,3.835,open dumping,13.56,78.0,0,163464,13.3,100.81,71.5,9.12,10143,5788.24,3.22
+11.13,Aceh,Kabupaten Gayo Lues,Kabupaten,97.3379,3.9693,open dumping,0.0,42.0,0,110542,16.77,100.02,56.83,8.91,10402,3799.99,10.19
+11.14,Aceh,Kabupaten Aceh Jaya,Kabupaten,95.6958,4.8204,open dumping,1.69,51.0,0,102242,10.37,102.12,83.17,9.51,11625,3878.75,5.16
+11.15,Aceh,Kabupaten Nagan Raya,Kabupaten,96.519,4.1725,controlled landfill,73.23,72.0,2,180440,15.42,96.16,88.12,9.9,9890,13307.88,4.68
+11.16,Aceh,Kabupaten Aceh Tamiang,Kabupaten,97.9057,4.2253,sanitary landfill,28.12,124.0,2,316534,10.84,104.21,87.41,9.55,10158,12005.78,8.35
+11.17,Aceh,Kabupaten Bener Meriah,Kabupaten,96.9806,4.791,open dumping,13.82,69.0,1,177600,16.2,104.67,91.16,10.42,12899,7053.89,2.04
+11.18,Aceh,Kabupaten Pidie Jaya,Kabupaten,96.2238,5.0915,open dumping,1.51,66.0,0,170580,16.12,92.96,82.09,10.14,11773,5014.53,3.2
+11.71,Aceh,Kota Banda Aceh,Kota,95.3293,5.572,open dumping,2.63,259.0,24,270795,5.45,98.48,99.22,13.45,18604,27963.46,2.14
+11.72,Aceh,Kota Sabang,Kota,95.322,5.8315,controlled landfill,97.11,18.0,0,44610,12.75,107.15,95.99,11.24,13297,1973.97,2.57
+11.73,Aceh,Kota Lhokseumawe,Kota,97.1142,5.171,open dumping,12.45,102.0,0,206394,9.01,103.46,94.33,11.65,13420,12720.91,16.47
+11.74,Aceh,Kota Langsa,Kota,97.9742,4.4926,controlled landfill,63.65,92.0,50,204203,8.59,101.7,95.08,11.61,13881,7723.06,9.2
+11.75,Aceh,Kota Subulussalam,Kota,97.9392,2.7231,open dumping,4.17,53.0,0,103499,13.88,98.73,64.22,8.76,9237,2988.08,19.39
+12.01,Sumatera Utara,Kabupaten Tapanuli Tengah,Kabupaten,98.685,1.8961,open dumping,0.1,197.0,1,410849,11.03,98.69,65.12,9.06,12185,14559.65,11.23
+12.02,Sumatera Utara,Kabupaten Tapanuli Utara,Kabupaten,99.0639,2.023,open dumping,0.05,132.0,3,334715,7.47,101.74,92.62,10.6,13088,12051.74,2.27
+12.03,Sumatera Utara,Kabupaten Tapanuli Selatan,Kabupaten,99.2107,1.5442,open dumping,0.17,161.0,2,324079,6.16,98.3,64.68,9.74,12764,23638.0,6.0
+12.04,Sumatera Utara,Kabupaten Nias,Kabupaten,97.7435,1.0706,open dumping,0.59,59.0,0,159325,14.51,103.12,33.91,6.51,8582,5668.82,0.19
+12.05,Sumatera Utara,Kabupaten Langkat,Kabupaten,98.1901,3.7703,controlled landfill,0.07,763.0,1,1100570,8.42,97.97,90.81,9.11,12923,68152.02,14.13
+12.06,Sumatera Utara,Kabupaten Karo,Kabupaten,98.3332,3.0779,open dumping,0.25,277.0,0,437547,6.66,100.9,92.33,10.44,14006,30462.81,3.9
+12.07,Sumatera Utara,Kabupaten Deli Serdang,Kabupaten,98.7143,3.4734,tidak terisi,22.9,1024.0,0,2106860,3.11,94.71,97.02,10.69,14197,162247.88,28.54
+12.08,Sumatera Utara,Kabupaten Simalungun,Kabupaten,98.7891,2.9654,open dumping,0.31,518.0,5,1082872,6.91,100.73,98.05,9.91,13032,64810.17,10.47
+12.09,Sumatera Utara,Kabupaten Asahan,Kabupaten,99.6091,2.8343,open dumping,5.63,407.0,21,835180,7.18,99.35,94.44,9.2,13234,63144.24,20.68
+12.10,Sumatera Utara,Kabupaten Labuhanbatu,Kabupaten,100.1639,2.2913,open dumping,3.98,260.0,5,533334,7.37,94.93,92.72,9.68,13043,54829.28,32.11
+12.11,Sumatera Utara,Kabupaten Dairi,Kabupaten,98.3146,2.8264,open dumping,1.51,165.0,2,342229,6.98,101.23,97.71,10.19,12089,13617.06,0.45
+12.12,Sumatera Utara,Kabupaten Toba,Kabupaten,99.2517,2.3711,open dumping,0.48,108.0,60,222422,7.21,96.36,94.65,10.83,13552,10831.86,5.87
+12.13,Sumatera Utara,Kabupaten Mandailing Natal,Kabupaten,99.4331,0.8014,open dumping,0.0,199.0,0,521528,7.91,102.08,48.89,9.29,11606,22043.92,11.22
+12.14,Sumatera Utara,Kabupaten Nias Selatan,Kabupaten,98.6844,0.1289,open dumping,0.81,195.0,0,404325,16.16,104.93,22.63,6.72,8443,9629.63,0.17
+12.15,Sumatera Utara,Kabupaten Pakpak Bharat,Kabupaten,98.2678,2.5145,open dumping,13.84,23.0,1,58261,6.4,99.89,89.02,9.95,9816,1871.67,0.18
+12.16,Sumatera Utara,Kabupaten Humbang Hasundutan,Kabupaten,98.5991,2.2426,controlled landfill,37.89,104.0,1,211870,7.8,95.27,97.58,10.36,9482,8831.08,1.52
+12.17,Sumatera Utara,Kabupaten Samosir,Kabupaten,98.7348,2.5695,controlled landfill,87.1,57.0,1,146539,10.79,104.47,97.99,9.82,10497,6509.11,0.48
+12.18,Sumatera Utara,Kabupaten Serdang Bedagai,Kabupaten,99.0751,3.3519,open dumping,0.01,279.0,0,708267,6.18,90.43,95.87,9.14,12953,46220.2,16.59
+12.19,Sumatera Utara,Kabupaten Batu Bara,Kabupaten,99.4483,3.2556,open dumping,0.0,184.0,0,450421,10.1,96.07,93.49,8.72,12216,51388.29,44.2
+12.21,Sumatera Utara,Kabupaten Padang Lawas,Kabupaten,99.8182,1.1517,open dumping,0.0,193.0,0,290481,7.32,103.2,66.39,9.65,10601,20555.91,16.38
+12.22,Sumatera Utara,Kabupaten Labuhanbatu Selatan,Kabupaten,100.0809,1.8481,open dumping,5.74,132.0,11,347767,6.8,93.35,86.23,9.39,13178,46170.5,41.19
+12.23,Sumatera Utara,Kabupaten Labuhanbatu Utara,Kabupaten,99.7317,2.4349,open dumping,3.46,160.0,3,422072,8.42,104.67,91.13,9.17,13864,39677.85,26.93
+12.24,Sumatera Utara,Kabupaten Nias Utara,Kabupaten,97.3351,1.3272,tidak memiliki tpa,0.0,63.0,0,164166,20.79,108.17,59.43,7.39,8096,5128.29,0.21
+12.25,Sumatera Utara,Kabupaten Nias Barat,Kabupaten,97.4977,1.0589,tidak memiliki tpa,0.25,39.0,0,100960,22.47,115.7,50.34,7.53,7378,2671.71,0.24
+12.71,Sumatera Utara,Kota Medan,Kota,98.6812,3.6469,sanitary landfill,71.37,1740.0,12,2510147,7.25,100.0,93.15,11.81,16918,353289.26,14.07
+12.72,Sumatera Utara,Kota Pematangsiantar,Kota,99.0623,2.9654,open dumping,7.07,161.0,0,281250,6.24,100.52,93.41,11.84,14213,18451.1,17.32
+12.73,Sumatera Utara,Kota Sibolga,Kota,98.7846,1.737,open dumping,0.65,41.0,0,92774,10.28,102.32,49.41,10.62,13787,7575.0,5.05
+12.74,Sumatera Utara,Kota Tanjung Balai,Kota,99.7905,2.9465,open dumping,3.81,94.0,2,190449,10.67,104.31,92.45,9.91,13245,13141.28,21.56
+12.75,Sumatera Utara,Kota Binjai,Kota,98.49,3.6168,open dumping,21.43,154.0,5,314552,4.71,98.28,98.5,11.22,12899,16644.36,11.16
+12.76,Sumatera Utara,Kota Tebing Tinggi,Kota,99.1623,3.3274,controlled landfill,96.91,128.0,2,184883,8.74,96.95,98.29,10.89,15118,8265.04,10.73
+12.77,Sumatera Utara,Kota Padangsidimpuan,Kota,99.2832,1.3887,open dumping,15.78,165.0,2,247535,5.61,94.57,54.69,11.31,12636,9132.34,4.13
+12.78,Sumatera Utara,Kota Gunungsitoli,Kota,97.5605,1.2805,open dumping,0.05,97.0,1,149739,13.85,102.48,58.97,8.96,9893,7647.11,0.19
+13.01,Sumatera Barat,Kabupaten Pesisir Selatan,Kabupaten,100.9302,-1.7221,controlled landfill,28.07,162.0,8,547763,6.52,95.7,84.5,9.35,10894,20357.36,6.79
+13.02,Sumatera Barat,Kabupaten Solok,Kabupaten,100.8043,-0.927,controlled landfill,26.92,164.0,7,420412,6.52,95.62,57.11,8.54,11628,19412.79,4.97
+13.03,Sumatera Barat,Kabupaten Sijunjung,Kabupaten,101.0678,-0.6455,open dumping,47.98,101.0,53,252768,5.15,96.39,75.49,8.95,12315,13536.75,2.89
+13.04,Sumatera Barat,Kabupaten Tanah Datar,Kabupaten,100.5772,-0.4529,controlled landfill,58.96,131.0,15,397235,3.59,95.99,69.6,9.55,11841,18472.04,10.47
+13.05,Sumatera Barat,Kabupaten Padang Pariaman,Kabupaten,100.236,-0.5491,open dumping,9.81,248.0,3,474990,5.86,92.21,65.76,8.79,12500,27793.21,10.47
+13.06,Sumatera Barat,Kabupaten Agam,Kabupaten,100.151,-0.2372,controlled landfill,33.79,232.0,1,574226,5.97,95.68,79.29,9.77,11448,29599.64,10.43
+13.07,Sumatera Barat,Kabupaten Lima Puluh Kota,Kabupaten,100.5809,0.0138,tidak memiliki tpa,11.3,164.0,2,410327,6.1,91.07,65.79,8.72,11191,22486.38,6.71
+13.08,Sumatera Barat,Kabupaten Pasaman,Kabupaten,100.0311,0.4069,open dumping,21.93,127.0,6,327768,6.02,95.81,53.74,8.52,9681,12909.78,3.76
+13.09,Sumatera Barat,Kabupaten Kepulauan Mentawai,Kabupaten,98.8758,-1.3244,tidak memiliki tpa,4.52,39.0,1,95323,13.22,131.37,79.06,8.49,7629,6590.78,2.53
+13.10,Sumatera Barat,Kabupaten Dharmasraya,Kabupaten,101.59,-1.2469,tidak terisi,24.47,122.0,0,252149,4.61,99.75,83.12,9.38,12958,15399.82,5.05
+13.11,Sumatera Barat,Kabupaten Solok Selatan,Kabupaten,101.2526,-1.3572,open dumping,27.7,67.0,2,201979,6.0,94.73,60.32,9.49,11840,8157.2,4.07
+13.12,Sumatera Barat,Kabupaten Pasaman Barat,Kabupaten,99.7194,0.1876,open dumping,5.14,185.0,0,468987,6.3,96.87,74.02,9.55,10452,23014.44,13.08
+13.71,Sumatera Barat,Kota Padang,Kota,100.4506,-0.9308,controlled landfill,98.94,669.0,134,975548,3.63,100.11,80.28,11.92,16255,88987.41,10.61
+13.72,Sumatera Barat,Kota Solok,Kota,100.6538,-0.7622,controlled landfill,84.25,59.0,13,82654,2.91,96.51,93.09,11.39,13788,5879.31,4.35
+13.73,Sumatera Barat,Kota Sawahlunto,Kota,100.7478,-0.6703,controlled landfill,93.21,19.0,8,70664,2.72,98.1,87.71,10.62,12166,5441.23,10.47
+13.74,Sumatera Barat,Kota Padang Panjang,Kota,100.3932,-0.4655,controlled landfill,80.97,51.0,5,61072,4.97,99.07,84.62,12.02,12481,5067.66,8.34
+13.75,Sumatera Barat,Kota Bukittinggi,Kota,100.3695,-0.3052,tidak memiliki tpa,14.11,136.0,3,126764,3.78,95.6,89.33,11.91,15026,12420.04,5.41
+13.76,Sumatera Barat,Kota Payakumbuh,Kota,100.6313,-0.2142,tidak terisi,20.77,98.0,0,150446,4.95,91.41,92.34,11.11,14978,9812.97,4.78
+13.77,Sumatera Barat,Kota Pariaman,Kota,100.1463,-0.6271,open dumping,25.66,41.0,3,100516,3.83,92.85,87.24,11.33,14602,7284.82,6.88
+14.01,Riau,Kabupaten Kampar,Kabupaten,101.116,0.2915,tidak terisi,8.84,539.0,0,921673,6.29,91.81,97.65,9.87,12743,126481.81,24.27
+14.02,Riau,Kabupaten Indragiri Hulu,Kabupaten,102.3072,-0.4834,open dumping,25.01,195.0,3,480336,5.83,94.62,89.19,8.63,12088,65628.37,27.27
+14.03,Riau,Kabupaten Bengkalis,Kabupaten,101.5699,1.2847,controlled landfill,17.88,273.0,8,604531,6.08,109.68,94.13,9.94,13052,174750.27,15.05
+14.04,Riau,Kabupaten Indragiri Hilir,Kabupaten,103.2256,-0.2784,open dumping,18.71,348.0,1,699324,4.95,111.09,68.69,7.5,11602,104690.77,26.04
+14.05,Riau,Kabupaten Pelalawan,Kabupaten,102.2093,0.1578,open dumping,2.49,174.0,3,427434,7.24,96.03,92.4,9.02,13377,85023.15,48.89
+14.06,Riau,Kabupaten Rokan Hulu,Kabupaten,100.4722,0.9028,open dumping,7.11,283.0,1,609692,8.71,102.54,94.12,9.18,11380,65285.04,26.42
+14.07,Riau,Kabupaten Rokan Hilir,Kabupaten,100.7008,1.8886,controlled landfill,16.06,347.0,10,691826,7.16,110.82,90.71,8.65,11491,108128.34,20.64
+14.08,Riau,Kabupaten Siak,Kabupaten,101.8205,0.8348,open dumping,0.67,198.0,2,496891,4.4,101.48,95.38,9.94,13928,131784.01,39.12
+14.09,Riau,Kabupaten Kuantan Singingi,Kabupaten,101.4822,-0.4704,controlled landfill,25.34,146.0,1,356220,6.99,90.49,93.08,9.34,11930,58465.42,26.84
+14.10,Riau,Kabupaten Kepulauan Meranti,Kabupaten,102.7083,0.8589,open dumping,1.74,85.0,1,217407,20.51,112.16,64.18,8.24,9655,29591.83,25.07
+14.71,Riau,Kota Pekanbaru,Kota,101.4679,0.5789,open dumping,22.05,1051.0,55,1046046,3.19,94.53,97.38,12.09,16225,184531.85,20.2
+14.72,Riau,Kota Dumai,Kota,101.2311,1.8633,open dumping,22.92,178.0,34,341006,3.08,109.01,97.99,10.31,13788,57696.15,58.35
+15.01,Jambi,Kabupaten Kerinci,Kabupaten,101.5988,-2.0558,controlled landfill,38.91,128.0,1,259640,7.48,100.66,72.1,8.88,11997,15810.23,2.89
+15.02,Jambi,Kabupaten Merangin,Kabupaten,102.1112,-2.2098,open dumping,0.2,187.0,3,383224,8.07,99.22,82.2,8.66,12268,27872.46,7.57
+15.03,Jambi,Kabupaten Sarolangun,Kabupaten,102.6364,-2.3247,tidak terisi,0.93,123.0,0,314735,8.74,94.03,87.69,8.83,13416,24648.62,3.82
+15.04,Jambi,Kabupaten Batanghari,Kabupaten,103.005,-1.8603,controlled landfill,0.0,127.0,0,323914,8.27,92.65,90.43,8.66,11587,28604.4,9.95
+15.05,Jambi,Kabupaten Muaro Jambi,Kabupaten,103.803,-1.7005,open dumping,11.89,214.0,10,435795,4.32,100.31,91.21,8.97,11042,43945.36,13.49
+15.06,Jambi,Kabupaten Tanjung Jabung Barat,Kabupaten,103.0612,-1.0996,open dumping,0.04,167.0,5,344131,9.67,104.1,81.6,8.8,11648,61822.99,16.72
+15.07,Jambi,Kabupaten Tanjung Jabung Timur,Kabupaten,103.8762,-1.2579,open dumping,0.34,118.0,1,243255,9.96,103.87,77.44,7.72,11157,30804.34,7.1
+15.08,Jambi,Kabupaten Bungo,Kabupaten,101.9736,-1.5405,controlled landfill,26.33,190.0,11,390852,5.17,97.15,84.27,8.62,13626,29288.06,6.88
+15.09,Jambi,Kabupaten Tebo,Kabupaten,102.4102,-1.3729,controlled landfill,32.82,143.0,3,363894,5.97,97.36,85.4,8.3,12158,24823.83,6.55
+15.71,Jambi,Kota Jambi,Kota,103.613,-1.6154,controlled landfill,94.26,447.0,44,649260,7.69,99.6,95.83,11.73,14320,47102.89,10.05
+15.72,Jambi,Kota Sungai Penuh,Kota,101.3389,-2.1374,open dumping,23.75,51.0,6,102961,3.23,106.14,80.83,10.76,12405,11078.92,0.68
+16.01,Sumatera Selatan,Kabupaten Ogan Komering Ulu,Kabupaten,104.0121,-4.1343,open dumping,0.08,156.0,0,390470,10.08,88.61,86.63,9.22,12182,22256.88,19.48
+16.02,Sumatera Selatan,Kabupaten Ogan Komering Ilir,Kabupaten,105.3835,-3.3515,tidak terisi,5.4,324.0,0,825692,11.84,100.93,77.92,7.61,13082,50960.56,22.6
+16.03,Sumatera Selatan,Kabupaten Muara Enim,Kabupaten,103.9513,-3.8545,controlled landfill,51.62,238.0,2,654720,9.45,100.13,90.43,8.6,13040,128196.33,10.09
+16.04,Sumatera Selatan,Kabupaten Lahat,Kabupaten,103.4081,-3.8877,controlled landfill,58.37,180.0,3,460814,13.69,88.66,79.06,9.15,12027,32401.65,4.15
+16.05,Sumatera Selatan,Kabupaten Musi Rawas,Kabupaten,103.2007,-3.1471,open dumping,20.06,172.0,3,419572,12.67,95.9,77.38,7.74,11852,27232.74,15.13
+16.06,Sumatera Selatan,Kabupaten Musi Banyuasin,Kabupaten,103.7115,-2.4967,controlled landfill,38.75,270.0,17,666458,9.97,98.7,91.16,8.45,12206,98937.71,12.11
+16.07,Sumatera Selatan,Kabupaten Banyuasin,Kabupaten,105.1305,-2.3923,open dumping,0.06,533.0,11,908792,8.48,99.78,81.25,7.78,11939,43763.6,23.64
+16.08,Sumatera Selatan,Kabupaten Ogan Komering Ulu Timur,Kabupaten,104.5532,-4.1589,controlled landfill,48.51,278.0,7,685776,8.86,96.02,91.17,8.26,13469,22541.51,10.0
+16.09,Sumatera Selatan,Kabupaten Ogan Komering Ulu Selatan,Kabupaten,103.9525,-4.5867,controlled landfill,54.76,169.0,1,439948,9.17,100.14,80.99,8.54,10501,12801.41,8.49
+16.10,Sumatera Selatan,Kabupaten Ogan Ilir,Kabupaten,104.631,-3.4201,open dumping,0.0,178.0,0,446141,11.69,89.91,76.19,8.29,12902,16324.27,11.77
+16.11,Sumatera Selatan,Kabupaten Empat Lawang,Kabupaten,102.9296,-3.7272,open dumping,0.88,135.0,0,352187,10.48,91.2,71.25,8.18,11901,7381.15,12.35
+16.12,Sumatera Selatan,Kabupaten Penukal Abab Lematang Ilir,Kabupaten,104.0113,-3.1951,open dumping,4.17,84.0,0,210633,9.27,96.97,98.98,7.58,10378,10339.89,2.93
+16.13,Sumatera Selatan,Kabupaten Musi Rawas Utara,Kabupaten,102.7146,-2.7301,open dumping,1.84,81.0,0,203119,15.25,96.13,77.25,7.81,11999,10072.6,6.41
+16.71,Sumatera Selatan,Kota Palembang,Kota,104.7371,-2.9904,open dumping,21.18,1261.0,85,1740559,9.04,96.97,93.29,11.26,17069,226466.13,31.7
+16.72,Sumatera Selatan,Kota Pagar Alam,Kota,103.263,-4.1382,controlled landfill,62.73,78.0,1,151820,7.7,96.53,69.09,9.79,11059,4170.93,1.85
+16.73,Sumatera Selatan,Kota Lubuk Linggau,Kota,102.8649,-3.2435,open dumping,0.02,161.0,1,251980,10.49,93.57,93.97,10.16,15583,9386.8,7.48
+16.74,Sumatera Selatan,Kota Prabumulih,Kota,104.2285,-3.4416,open dumping,21.86,102.0,34,208461,9.75,91.08,94.59,10.38,14858,11336.75,10.92
+17.01,Bengkulu,Kabupaten Bengkulu Selatan,Kabupaten,103.0087,-4.3737,open dumping,0.0,87.0,0,176907,15.72,99.29,87.2,9.61,11914,8507.58,2.97
+17.02,Bengkulu,Kabupaten Rejang Lebong,Kabupaten,102.7011,-3.4397,open dumping,0.42,144.0,0,294879,11.71,100.19,81.43,9.06,12520,14026.51,3.93
+17.03,Bengkulu,Kabupaten Bengkulu Utara,Kabupaten,101.8577,-3.1885,controlled landfill,80.34,186.0,17,316824,10.07,93.71,86.55,8.63,12728,13676.46,7.16
+17.04,Bengkulu,Kabupaten Kaur,Kabupaten,103.3736,-4.5854,tidak terisi,3.94,53.0,0,135779,15.82,97.48,92.4,8.96,10632,5390.27,3.68
+17.05,Bengkulu,Kabupaten Seluma,Kabupaten,102.6795,-4.0564,tidak terisi,0.47,108.0,0,222168,15.98,95.1,91.67,8.44,10348,6851.38,8.35
+17.06,Bengkulu,Kabupaten Muko Muko,Kabupaten,101.5758,-2.7177,open dumping,0.05,101.0,0,207380,10.05,105.21,87.27,8.9,12344,8306.43,10.63
+17.07,Bengkulu,Kabupaten Lebong,Kabupaten,102.2065,-3.0511,open dumping,0.0,46.0,0,114499,10.1,103.22,52.32,8.59,13458,4931.15,5.27
+17.08,Bengkulu,Kabupaten Kepahiang,Kabupaten,102.6627,-3.6475,open dumping,1.29,62.0,1,159639,10.38,97.28,75.15,8.62,11417,6858.36,6.56
+17.09,Bengkulu,Kabupaten Bengkulu Tengah,Kabupaten,102.3773,-3.6615,tidak memiliki tpa,1.57,61.0,0,125675,9.74,96.02,88.84,7.95,11580,7175.14,13.78
+17.71,Bengkulu,Kota Bengkulu,Kota,102.3269,-3.8756,open dumping,1.33,159.0,9,409591,11.91,96.44,95.72,12.2,16509,35724.28,2.76
+18.01,Lampung,Kabupaten Lampung Selatan,Kabupaten,105.5071,-5.5359,controlled landfill,90.77,787.0,8,1147198,12.05,90.17,96.41,8.16,11906,65658.66,23.55
+18.02,Lampung,Kabupaten Lampung Tengah,Kabupaten,105.3242,-4.8787,open dumping,9.79,694.0,6,1557290,9.59,90.48,86.78,8.19,13541,105453.48,22.63
+18.03,Lampung,Kabupaten Lampung Utara,Kabupaten,104.8662,-4.8016,open dumping,8.11,267.0,4,671492,15.78,93.83,77.23,8.68,10722,34459.78,13.91
+18.04,Lampung,Kabupaten Lampung Barat,Kabupaten,104.2934,-5.1202,controlled landfill,28.1,126.0,0,322589,9.93,97.39,83.19,8.58,12303,10773.02,5.88
+18.05,Lampung,Kabupaten Tulang Bawang,Kabupaten,105.5183,-4.3522,controlled landfill,10.13,180.0,3,460341,7.54,94.4,88.78,8.05,13006,33239.21,25.17
+18.06,Lampung,Kabupaten Tanggamus,Kabupaten,104.7948,-5.5179,controlled landfill,12.0,374.0,38,685539,10.1,92.32,75.13,7.84,11340,22724.73,5.86
+18.07,Lampung,Kabupaten Lampung Timur,Kabupaten,105.5887,-5.1396,controlled landfill,4.66,571.0,3,1175365,12.15,88.26,88.94,8.55,12180,60936.45,8.93
+18.08,Lampung,Kabupaten Way Kanan,Kabupaten,104.5177,-4.5776,controlled landfill,12.32,198.0,18,509245,9.36,97.43,81.71,7.92,11296,21004.54,22.31
+18.09,Lampung,Kabupaten Pesawaran,Kabupaten,105.0799,-5.4679,open dumping,7.11,198.0,22,512164,10.93,90.2,88.57,8.21,10046,23446.54,13.76
+18.10,Lampung,Kabupaten Pringsewu,Kabupaten,104.9654,-5.3571,open dumping,7.6,175.0,3,434739,7.6,91.62,88.52,8.73,12619,16414.57,14.66
+18.11,Lampung,Kabupaten Mesuji,Kabupaten,105.3768,-3.9763,open dumping,0.86,98.0,0,248750,5.92,93.98,90.06,7.31,10392,15436.94,25.15
+18.12,Lampung,Kabupaten Tulang Bawang Barat,Kabupaten,105.1346,-4.4325,open dumping,3.27,118.0,11,304759,6.72,94.72,84.42,7.91,10595,16862.32,26.97
+18.13,Lampung,Kabupaten Pesisir Barat,Kabupaten,104.1883,-5.3653,open dumping,0.4,69.0,0,177385,12.13,99.6,89.93,8.98,10338,6679.74,3.01
+18.71,Lampung,Kota Bandar Lampung,Kota,105.2575,-5.4306,open dumping,7.3,700.0,12,1237627,6.95,86.86,89.66,11.18,14779,85979.57,19.66
+18.72,Lampung,Kota Metro,Kota,105.3029,-5.1306,open dumping,11.98,112.0,23,179309,6.44,90.28,99.29,11.2,13969,9185.2,17.31
+19.01,Kepulauan Bangka Belitung,Kabupaten Bangka,Kabupaten,105.9373,-1.9513,open dumping,7.12,139.0,6,350006,4.71,108.8,97.59,8.92,14037,21896.44,25.17
+19.02,Kepulauan Bangka Belitung,Kabupaten Belitung,Kabupaten,107.6623,-2.883,open dumping,0.89,99.0,4,195675,6.44,106.86,95.5,9.12,15105,15243.01,12.58
+19.03,Kepulauan Bangka Belitung,Kabupaten Bangka Selatan,Kabupaten,106.2899,-2.7791,controlled landfill,65.79,86.0,3,213683,4.17,109.34,92.56,7.26,13315,13087.97,4.93
+19.04,Kepulauan Bangka Belitung,Kabupaten Bangka Tengah,Kabupaten,106.0996,-2.4329,open dumping,18.6,116.0,8,216454,6.7,107.89,97.75,7.58,14222,12935.8,11.41
+19.05,Kepulauan Bangka Belitung,Kabupaten Bangka Barat,Kabupaten,105.5392,-1.852,open dumping,0.63,85.0,4,221628,2.92,109.92,96.5,8.08,13799,21406.32,50.88
+19.06,Kepulauan Bangka Belitung,Kabupaten Belitung Timur,Kabupaten,108.0078,-2.9203,open dumping,1.08,53.0,2,135877,6.69,110.15,94.44,9.04,13084,11978.07,20.85
+19.71,Kepulauan Bangka Belitung,Kota Pangkal Pinang,Kota,106.1013,-2.1007,open dumping,4.94,106.0,2,236426,4.5,114.37,99.11,11.15,17470,20361.26,9.83
+21.01,Kepulauan Riau,Kabupaten Bintan,Kabupaten,104.5624,1.0189,controlled landfill,82.78,60.0,13,172663,4.77,109.14,87.92,9.5,15983,33013.28,46.39
+21.02,Kepulauan Riau,Kabupaten Karimun,Kabupaten,103.4197,0.7882,open dumping,10.01,254.0,4,268590,5.16,117.89,95.66,9.07,14332,19945.96,13.8
+21.03,Kepulauan Riau,Kabupaten Natuna,Kabupaten,108.2101,3.8827,open dumping,0.0,33.0,8,87825,4.81,120.76,77.9,9.32,16028,24416.56,0.75
+21.04,Kepulauan Riau,Kabupaten Lingga,Kabupaten,104.6006,-0.1688,controlled landfill,38.68,51.0,1,103880,9.12,117.46,79.41,7.88,13508,5953.28,0.59
+21.05,Kepulauan Riau,Kabupaten Kepulauan Anambas,Kabupaten,105.7543,2.9352,tidak memiliki tpa,14.23,15.0,4,50983,6.35,136.24,24.21,8.0,13404,20123.5,0.13
+21.71,Kepulauan Riau,Kota Batam,Kota,104.0215,1.067,open dumping,5.45,1161.0,163,1316743,3.81,114.46,93.63,11.45,20348,253639.82,57.24
+21.72,Kepulauan Riau,Kota Tanjung Pinang,Kota,104.4936,0.9117,open dumping,29.0,156.0,32,242421,5.96,113.91,89.23,10.84,17178,26638.82,5.64
+31.01,DKI Jakarta,Kabupaten Administrasi Kepulauan Seribu,Kabupaten,106.5804,-5.635,open dumping,32.73,30.0,23,29355,12.37,136.85,92.8,9.28,15403,7451.41,3.59
+31.71,DKI Jakarta,Kota Administrasi Jakarta Pusat,Kota,106.8358,-6.187,open dumping,17.68,858.0,619,1032236,4.7,130.65,88.85,11.93,20301,985621.24,0.78
+31.72,DKI Jakarta,Kota Administrasi Jakarta Utara,Kota,106.8574,-6.1279,open dumping,21.49,1411.0,517,1822156,6.33,123.88,92.72,11.31,21297,713972.45,28.18
+31.73,DKI Jakarta,Kota Administrasi Jakarta Barat,Kota,106.7549,-6.1661,open dumping,25.94,1943.0,415,2494110,3.91,127.02,93.0,11.26,23650,670134.94,5.11
+31.74,DKI Jakarta,Kota Administrasi Jakarta Selatan,Kota,106.8073,-6.2639,open dumping,19.97,2005.0,495,2207857,3.23,124.93,93.45,12.25,27182,907809.26,1.41
+31.75,DKI Jakarta,Kota Administrasi Jakarta Timur,Kota,106.8864,-6.2827,open dumping,16.28,2455.0,333,3083988,3.94,121.45,97.81,12.05,20702,674156.6,25.87
+32.01,Jawa Barat,Kabupaten Bogor,Kabupaten,106.5964,-6.5469,open dumping,22.1,2784.0,380,5760944,6.26,130.33,67.17,8.91,12517,336363.58,49.91
+32.02,Jawa Barat,Kabupaten Sukabumi,Kabupaten,106.7313,-7.08,open dumping,23.94,1128.0,48,2875411,6.41,105.11,59.25,7.64,10756,95380.66,16.74
+32.03,Jawa Barat,Kabupaten Cianjur,Kabupaten,107.1116,-7.0743,open dumping,2.67,1305.0,7,2634844,9.82,108.09,61.11,7.7,9744,69317.96,6.9
+32.04,Jawa Barat,Kabupaten Bandung,Kabupaten,107.6427,-7.0604,open dumping,7.77,1762.0,57,3812412,6.04,115.48,70.4,9.62,12232,179920.82,50.8
+32.05,Jawa Barat,Kabupaten Garut,Kabupaten,107.7058,-7.3417,open dumping,13.98,1141.0,23,2779698,9.39,111.65,53.35,7.98,9950,85999.21,9.09
+32.06,Jawa Barat,Kabupaten Tasikmalaya,Kabupaten,108.0658,-7.4266,open dumping,0.96,798.0,14,1946197,10.15,100.51,58.76,7.99,9753,54303.99,8.07
+32.07,Jawa Barat,Kabupaten Ciamis,Kabupaten,108.4002,-7.3096,controlled landfill,80.17,501.0,254,1273158,7.19,103.5,75.84,8.24,10933,46592.84,7.19
+32.08,Jawa Barat,Kabupaten Kuningan,Kabupaten,108.5511,-6.9704,open dumping,12.11,486.0,15,1236761,10.74,101.02,89.38,8.08,11193,41955.26,2.13
+32.09,Jawa Barat,Kabupaten Cirebon,Kabupaten,108.4458,-6.7514,open dumping,3.18,1250.0,42,2438657,10.23,109.91,90.78,7.89,12339,73956.62,19.66
+32.10,Jawa Barat,Kabupaten Majalengka,Kabupaten,108.2814,-6.8129,tidak terisi,1.53,938.0,0,1374601,10.31,105.07,81.85,8.07,11612,50566.15,27.67
+32.11,Jawa Barat,Kabupaten Sumedang,Kabupaten,107.9731,-6.8068,open dumping,14.32,491.0,21,1203722,8.81,109.65,86.77,8.93,12506,50991.94,18.62
+32.12,Jawa Barat,Kabupaten Indramayu,Kabupaten,108.1839,-6.4511,open dumping,8.59,1122.0,7,1950316,11.02,113.51,93.41,7.07,11805,114662.65,41.18
+32.13,Jawa Barat,Kabupaten Subang,Kabupaten,107.7394,-6.5012,open dumping,3.63,660.0,19,1687343,9.23,113.8,90.56,7.87,12648,58570.13,12.15
+32.14,Jawa Barat,Kabupaten Purwakarta,Kabupaten,107.4031,-6.5912,tidak terisi,7.46,420.0,20,1075243,7.87,113.74,74.37,8.38,13874,94835.09,55.97
+32.15,Jawa Barat,Kabupaten Karawang,Kabupaten,107.4292,-6.2616,open dumping,3.69,1067.0,106,2607281,7.08,117.78,86.79,8.51,13840,337246.76,66.79
+32.16,Jawa Barat,Kabupaten Bekasi,Kabupaten,107.1519,-6.2329,open dumping,2.58,2404.0,257,3331400,4.36,118.95,90.24,10.31,13509,451511.53,75.89
+32.17,Jawa Barat,Kabupaten Bandung Barat,Kabupaten,107.4103,-6.9032,open dumping,6.88,763.0,69,1931072,9.87,114.1,55.95,8.5,10362,65913.62,40.21
+32.18,Jawa Barat,Kabupaten Pangandaran,Kabupaten,108.5627,-7.6363,open dumping,36.53,178.0,27,438741,8.03,99.49,93.02,8.18,10509,16758.24,4.59
+32.71,Jawa Barat,Kota Bogor,Kota,106.8091,-6.6113,controlled landfill,25.32,755.0,122,1089179,5.89,123.81,74.41,10.73,14110,65786.05,16.86
+32.72,Jawa Barat,Kota Sukabumi,Kota,106.9317,-6.9276,open dumping,14.23,186.0,3,375584,6.9,109.56,46.61,10.4,13201,17662.55,5.19
+32.73,Jawa Barat,Kota Bandung,Kota,107.6268,-6.9168,open dumping,22.18,1574.0,390,2569102,3.78,130.26,56.5,11.6,20038,403970.71,17.11
+32.74,Jawa Barat,Kota Cirebon,Kota,108.5564,-6.7388,open dumping,6.03,216.0,26,350130,8.66,111.31,92.67,10.57,13953,33079.44,10.4
+32.75,Jawa Barat,Kota Bekasi,Kota,106.9705,-6.297,open dumping,5.52,1801.0,260,2652952,3.96,123.55,97.93,12.12,17822,139070.61,31.9
+32.76,Jawa Barat,Kota Depok,Kota,106.8214,-6.3843,open dumping,17.36,1277.0,421,2173248,2.31,114.2,97.68,12.16,17764,101213.64,27.83
+32.77,Jawa Barat,Kota Cimahi,Kota,107.5426,-6.8837,open dumping,49.6,234.0,235,613954,4.2,121.8,79.18,11.54,14368,46684.22,42.03
+32.78,Jawa Barat,Kota Tasikmalaya,Kota,108.2246,-7.356,open dumping,17.71,333.0,64,767854,10.84,107.6,56.37,9.74,12430,31991.67,12.41
+32.79,Jawa Barat,Kota Banjar,Kota,108.5641,-7.3843,controlled landfill,89.37,84.0,34,214084,5.73,104.07,93.02,8.93,12791,5945.71,10.65
+33.01,Jawa Tengah,Kabupaten Cilacap,Kabupaten,108.8189,-7.4367,controlled landfill,18.39,964.0,269,2064810,9.41,103.44,87.6,7.66,12871,142706.51,53.44
+33.02,Jawa Tengah,Kabupaten Banyumas,Kabupaten,109.1386,-7.4584,controlled landfill,70.6,731.0,46,1883070,11.15,103.27,85.71,8.11,13845,79803.56,26.54
+33.03,Jawa Tengah,Kabupaten Purbalingga,Kabupaten,109.4151,-7.3697,open dumping,30.66,524.0,52,1057643,12.55,102.81,77.73,7.47,12345,36070.88,28.33
+33.04,Jawa Tengah,Kabupaten Banjarnegara,Kabupaten,109.6567,-7.3627,open dumping,24.29,429.0,34,1077335,13.28,103.34,52.44,7.11,11459,31351.51,17.37
+33.05,Jawa Tengah,Kabupaten Kebumen,Kabupaten,109.6113,-7.6434,open dumping,36.5,699.0,204,1448563,13.58,98.76,94.04,7.9,11109,41520.57,22.83
+33.06,Jawa Tengah,Kabupaten Purworejo,Kabupaten,109.9713,-7.6758,controlled landfill,73.21,324.0,118,808153,10.06,99.07,87.29,8.75,12632,26483.56,20.36
+33.07,Jawa Tengah,Kabupaten Wonosobo,Kabupaten,109.9336,-7.4095,controlled landfill,69.7,368.0,534,941526,13.34,99.99,62.58,7.01,12906,26743.57,17.66
+33.08,Jawa Tengah,Kabupaten Magelang,Kabupaten,110.2385,-7.5152,open dumping,54.21,671.0,557,1362099,9.9,100.37,80.94,8.05,11745,46981.5,25.07
+33.09,Jawa Tengah,Kabupaten Boyolali,Kabupaten,110.7133,-7.3806,open dumping,13.26,301.0,172,1118557,8.71,102.65,89.0,8.42,15085,48841.47,31.31
+33.10,Jawa Tengah,Kabupaten Klaten,Kabupaten,110.6269,-7.6908,open dumping,25.61,650.0,20,1308775,11.0,102.33,95.78,9.31,14481,58434.97,38.7
+33.11,Jawa Tengah,Kabupaten Sukoharjo,Kabupaten,110.8647,-7.674,open dumping,16.3,367.0,268,959018,6.83,101.43,96.27,10.03,13777,53489.29,38.32
+33.12,Jawa Tengah,Kabupaten Wonogiri,Kabupaten,110.949,-7.9581,open dumping,6.2,422.0,84,1059766,9.59,99.82,98.59,7.89,11343,42816.58,19.56
+33.13,Jawa Tengah,Kabupaten Karanganyar,Kabupaten,111.0551,-7.6011,open dumping,2.65,382.0,37,974825,8.48,104.55,98.66,9.28,13689,55089.0,46.47
+33.14,Jawa Tengah,Kabupaten Sragen,Kabupaten,110.9492,-7.401,open dumping,17.64,402.0,236,1018657,11.22,101.99,97.33,7.9,14922,56179.21,41.04
+33.15,Jawa Tengah,Kabupaten Grobogan,Kabupaten,110.8967,-7.1233,controlled landfill,52.5,859.0,278,1531863,10.63,105.41,97.19,7.52,12457,40143.91,15.52
+33.16,Jawa Tengah,Kabupaten Blora,Kabupaten,111.4192,-7.1184,open dumping,23.79,402.0,127,920104,10.58,103.33,92.46,7.48,11779,35239.01,11.42
+33.17,Jawa Tengah,Kabupaten Rembang,Kabupaten,111.4571,-6.7955,open dumping,14.28,273.0,35,674717,13.01,102.95,97.02,7.9,12550,27709.76,24.58
+33.18,Jawa Tengah,Kabupaten Pati,Kabupaten,111.0894,-6.72,open dumping,16.9,691.0,21,1392603,8.24,104.09,92.97,8.1,12656,63627.13,28.28
+33.19,Jawa Tengah,Kabupaten Kudus,Kabupaten,110.8777,-6.8138,open dumping,29.59,440.0,57,899832,6.59,106.39,96.56,9.52,13388,132316.91,75.36
+33.20,Jawa Tengah,Kabupaten Jepara,Kabupaten,110.7803,-6.5861,controlled landfill,55.41,433.0,46,1255376,5.79,106.47,71.71,8.38,12730,43448.83,33.39
+33.21,Jawa Tengah,Kabupaten Demak,Kabupaten,110.6379,-6.9286,open dumping,29.82,626.0,175,1276683,10.87,107.65,94.03,8.3,12508,38778.51,31.64
+33.22,Jawa Tengah,Kabupaten Semarang,Kabupaten,110.4028,-7.2893,open dumping,13.07,544.0,170,1107054,6.3,108.77,87.99,8.29,14408,70391.63,37.68
+33.23,Jawa Tengah,Kabupaten Temanggung,Kabupaten,110.1118,-7.2246,open dumping,32.28,411.0,118,827132,7.78,101.19,74.98,7.72,11430,31204.37,24.36
+33.24,Jawa Tengah,Kabupaten Kendal,Kabupaten,110.1458,-7.0077,open dumping,2.81,437.0,11,1087809,8.4,106.08,82.83,7.98,14294,64590.8,41.77
+33.25,Jawa Tengah,Kabupaten Batang,Kabupaten,109.8759,-7.0057,open dumping,5.02,472.0,14,855842,7.79,102.17,68.38,7.45,11781,33370.61,34.84
+33.26,Jawa Tengah,Kabupaten Pekalongan,Kabupaten,109.6237,-7.0654,open dumping,26.33,403.0,17,1041335,8.05,100.72,83.76,7.51,12654,32684.21,30.1
+33.27,Jawa Tengah,Kabupaten Pemalang,Kabupaten,109.388,-7.0125,open dumping,33.92,468.0,39,1576420,13.32,103.32,83.39,6.8,11009,37496.54,22.54
+33.28,Jawa Tengah,Kabupaten Tegal,Kabupaten,109.1419,-7.0401,open dumping,11.22,662.0,39,1713090,6.16,103.04,91.2,7.42,12071,51416.47,36.28
+33.29,Jawa Tengah,Kabupaten Brebes,Kabupaten,108.8898,-7.0494,open dumping,2.32,1033.0,3,2108502,14.15,105.36,83.87,6.62,12337,66309.53,19.26
+33.71,Jawa Tengah,Kota Magelang,Kota,110.2182,-7.4771,open dumping,7.02,85.0,88,122903,5.68,99.43,90.57,11.46,14591,12706.22,16.05
+33.73,Jawa Tengah,Kota Salatiga,Kota,110.4965,-7.3207,open dumping,30.78,115.0,119,205821,4.2,107.36,94.22,11.5,17947,19384.47,32.14
+33.74,Jawa Tengah,Kota Semarang,Kota,110.3863,-7.0254,open dumping,8.27,1190.0,857,1735503,3.8,108.26,98.22,11.22,18039,288050.38,28.02
+33.75,Jawa Tengah,Kota Pekalongan,Kota,109.6803,-6.8958,open dumping,39.85,162.0,29,327929,6.14,105.28,88.2,9.45,15524,15901.56,19.92
+33.76,Jawa Tengah,Kota Tegal,Kota,109.1174,-6.8669,open dumping,32.06,177.0,48,291687,7.28,106.17,94.13,9.42,15430,22247.69,17.53
+34.01,Daerah Istimewa Yogyakarta,Kabupaten Kulon Progo,Kabupaten,110.1481,-7.8136,controlled landfill,49.3,217.0,96,449501,14.53,106.47,98.07,9.58,12105,17929.51,10.34
+34.02,Daerah Istimewa Yogyakarta,Kabupaten Bantul,Kabupaten,110.3741,-7.9192,controlled landfill,44.29,422.0,564,1033465,11.54,105.56,95.25,10.4,17816,39170.71,14.31
+34.03,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul,Kabupaten,110.5469,-8.0101,controlled landfill,38.16,369.0,287,754056,14.15,111.29,98.34,7.65,11450,28869.98,8.29
+34.04,Daerah Istimewa Yogyakarta,Kabupaten Sleman,Kabupaten,110.3822,-7.6807,controlled landfill,22.24,585.0,494,1190034,6.71,109.64,97.57,11.73,18826,69114.42,11.94
+34.71,Daerah Istimewa Yogyakarta,Kota Yogyakarta,Kota,110.374,-7.8071,open dumping,56.6,332.0,660,375660,6.14,109.08,95.67,12.44,21703,52848.54,11.92
+35.01,Jawa Timur,Kabupaten Pacitan,Kabupaten,111.1409,-8.0976,controlled landfill,31.44,300.0,4,589357,12.97,91.65,83.57,8.01,11503,22510.01,7.64
+35.02,Jawa Timur,Kabupaten Ponorogo,Kabupaten,111.4947,-7.9669,open dumping,28.7,391.0,29,968994,8.86,99.34,93.28,7.96,12279,28989.92,9.81
+35.03,Jawa Timur,Kabupaten Trenggalek,Kabupaten,111.6515,-8.1314,controlled landfill,52.83,302.0,95,750476,10.29,95.04,86.53,8.16,12113,26249.0,20.26
+35.04,Jawa Timur,Kabupaten Tulungagung,Kabupaten,111.9014,-8.0749,open dumping,7.97,455.0,95,1125005,5.96,92.67,90.08,8.79,13213,55403.25,24.51
+35.05,Jawa Timur,Kabupaten Blitar,Kabupaten,112.2822,-8.139,open dumping,2.65,417.0,164,1282970,7.57,95.77,88.19,8.12,13302,51192.98,15.29
+35.06,Jawa Timur,Kabupaten Kediri,Kabupaten,112.1589,-7.7931,controlled landfill,59.8,677.0,43,1714171,9.81,95.06,94.35,8.49,13658,58721.19,23.64
+35.07,Jawa Timur,Kabupaten Malang,Kabupaten,112.685,-8.1162,controlled landfill,48.88,1094.0,195,2774002,8.78,104.82,89.16,7.99,12414,150228.0,33.63
+35.08,Jawa Timur,Kabupaten Lumajang,Kabupaten,113.1394,-8.1366,controlled landfill,58.36,553.0,28,1158367,8.6,91.92,82.91,7.29,11272,46492.44,23.11
+35.09,Jawa Timur,Kabupaten Jember,Kabupaten,113.6268,-8.2614,open dumping,1.89,1046.0,120,2635737,8.67,99.31,72.92,6.75,11792,110981.91,21.13
+35.10,Jawa Timur,Kabupaten Banyuwangi,Kabupaten,114.1424,-8.3369,open dumping,47.88,839.0,170,1774328,6.13,103.44,87.92,7.85,14726,118367.44,13.34
+35.11,Jawa Timur,Kabupaten Bondowoso,Kabupaten,113.8902,-7.9211,open dumping,0.13,315.0,4,800132,12.2,93.97,65.34,6.55,12955,28564.52,23.68
+35.12,Jawa Timur,Kabupaten Situbondo,Kabupaten,114.2666,-7.7996,controlled landfill,72.69,257.0,65,707572,11.17,91.69,68.31,7.17,12422,28974.88,21.68
+35.13,Jawa Timur,Kabupaten Probolinggo,Kabupaten,113.3028,-7.8688,open dumping,4.32,477.0,24,1200981,16.31,96.99,73.02,6.53,13423,49412.13,26.74
+35.14,Jawa Timur,Kabupaten Pasuruan,Kabupaten,112.8199,-7.7566,controlled landfill,30.61,834.0,177,1681022,8.21,103.68,87.57,7.52,12901,218782.55,61.54
+35.15,Jawa Timur,Kabupaten Sidoarjo,Kabupaten,112.6653,-7.4342,controlled landfill,90.3,892.0,221,2215288,4.4,105.51,97.96,11.05,17200,319245.71,49.63
+35.16,Jawa Timur,Kabupaten Mojokerto,Kabupaten,112.4924,-7.5161,controlled landfill,53.1,450.0,171,1170760,8.79,103.93,92.19,9.18,15365,122609.1,58.49
+35.17,Jawa Timur,Kabupaten Jombang,Kabupaten,112.2425,-7.5614,controlled landfill,69.36,531.0,139,1384556,8.36,103.34,97.32,8.89,13742,58192.08,22.24
+35.18,Jawa Timur,Kabupaten Nganjuk,Kabupaten,111.947,-7.6142,open dumping,49.42,744.0,281,1145155,10.06,96.47,92.66,8.27,14909,39070.26,16.81
+35.19,Jawa Timur,Kabupaten Madiun,Kabupaten,111.6713,-7.6139,controlled landfill,61.23,295.0,194,763828,10.4,98.9,92.99,8.25,14132,27482.74,15.34
+35.20,Jawa Timur,Kabupaten Magetan,Kabupaten,111.3507,-7.6546,controlled landfill,70.62,277.0,111,692785,9.14,96.02,91.47,8.85,14215,26371.69,12.71
+35.21,Jawa Timur,Kabupaten Ngawi,Kabupaten,111.3938,-7.4305,open dumping,27.46,372.0,47,889988,13.62,92.46,86.98,7.89,13659,27750.13,10.96
+35.22,Jawa Timur,Kabupaten Bojonegoro,Kabupaten,111.8089,-7.2325,open dumping,31.6,368.0,88,1335288,11.49,101.5,95.51,7.79,12528,104969.98,7.05
+35.23,Jawa Timur,Kabupaten Tuban,Kabupaten,111.8922,-6.9372,controlled landfill,66.37,529.0,57,1237088,14.13,100.05,90.6,7.55,12940,92538.34,29.62
+35.24,Jawa Timur,Kabupaten Lamongan,Kabupaten,112.3208,-7.1175,open dumping,35.31,555.0,230,1394222,12.03,102.36,93.76,8.82,13629,56106.14,12.33
+35.25,Jawa Timur,Kabupaten Gresik,Kabupaten,112.5644,-7.1422,controlled landfill,75.42,401.0,320,1390172,9.95,111.23,97.7,10.27,15609,202004.47,52.72
+35.26,Jawa Timur,Kabupaten Bangkalan,Kabupaten,112.8951,-7.0563,tidak memiliki tpa,22.74,418.0,17,1123061,18.25,102.81,71.82,6.22,10930,30704.31,3.16
+35.27,Jawa Timur,Kabupaten Sampang,Kabupaten,113.2536,-7.0526,controlled landfill,10.58,241.0,10,1038386,20.61,99.29,88.8,5.2,10679,26234.54,4.35
+35.28,Jawa Timur,Kabupaten Pamekasan,Kabupaten,113.494,-7.0513,controlled landfill,61.23,281.0,11,901666,12.77,99.91,76.19,7.3,10750,24303.86,8.14
+35.29,Jawa Timur,Kabupaten Sumenep,Kabupaten,113.8389,-6.9914,tidak terisi,17.3,361.0,0,1165227,17.02,106.85,81.09,6.25,11454,48799.39,7.49
+35.71,Jawa Timur,Kota Kediri,Kota,112.0083,-7.8291,open dumping,8.43,182.0,65,304129,6.04,96.29,98.19,11.23,15155,175166.36,77.71
+35.72,Jawa Timur,Kota Blitar,Kota,112.1662,-8.1014,tidak terisi,97.7,77.0,0,157785,6.6,96.29,97.99,10.89,16365,9871.55,10.3
+35.73,Jawa Timur,Kota Malang,Kota,112.6349,-7.9754,controlled landfill,99.11,731.0,239,886820,3.85,104.13,89.51,11.4,19513,108152.82,27.27
+35.74,Jawa Timur,Kota Probolinggo,Kota,113.2041,-7.7615,open dumping,22.88,122.0,48,254569,5.69,95.84,93.27,9.86,14970,16507.34,14.72
+35.75,Jawa Timur,Kota Pasuruan,Kota,112.9026,-7.6684,controlled landfill,92.82,149.0,89,225257,6.18,99.95,91.29,10.1,16100,12007.28,19.65
+35.76,Jawa Timur,Kota Mojokerto,Kota,112.432,-7.4632,open dumping,13.17,99.0,82,139817,5.05,101.05,99.01,11.45,16110,9181.09,9.47
+35.77,Jawa Timur,Kota Madiun,Kota,111.5283,-7.6282,open dumping,11.21,111.0,30,205316,3.89,98.62,98.38,12.13,19010,19964.06,13.89
+35.78,Jawa Timur,Kota Surabaya,Kota,112.7189,-7.2556,sanitary landfill,98.26,1811.0,660,2940265,3.56,106.45,99.81,11.31,21508,830543.35,19.38
+35.79,Jawa Timur,Kota Batu,Kota,112.5304,-7.8504,open dumping,59.66,122.0,179,227482,2.86,102.4,96.66,9.96,15590,23682.06,6.52
+36.01,Banten,Kabupaten Pandeglang,Kabupaten,105.7979,-6.5504,open dumping,2.88,566.0,7,1350503,8.51,88.96,63.4,7.67,10501,38754.23,7.45
+36.02,Banten,Kabupaten Lebak,Kabupaten,106.1849,-6.6303,open dumping,22.93,613.0,2,1478091,8.03,89.99,81.07,7.02,10740,40576.64,9.68
+36.03,Banten,Kabupaten Tangerang,Kabupaten,106.4802,-6.1716,open dumping,4.38,2663.0,123,3468939,6.42,104.98,91.37,9.4,14281,199839.37,32.52
+36.04,Banten,Kabupaten Serang,Kabupaten,105.9865,-6.0976,tidak memiliki tpa,0.99,1191.0,33,1738298,4.48,100.87,88.54,8.04,12477,108865.89,46.45
+36.71,Banten,Kota Tangerang,Kota,106.637,-6.1821,open dumping,11.09,1370.0,160,1979289,5.19,106.25,99.72,11.47,16647,242163.1,27.64
+36.72,Banten,Kota Cilegon,Kota,106.0204,-6.0052,open dumping,9.4,336.0,37,464999,3.44,95.53,97.73,10.41,15228,148562.63,55.94
+36.73,Banten,Kota Serang,Kota,106.1569,-6.1073,controlled landfill,79.9,521.0,82,756145,5.51,97.5,94.83,9.16,15908,45960.61,4.62
+36.74,Banten,Kota Tangerang Selatan,Kota,106.7112,-6.2971,open dumping,58.46,1029.0,316,1405035,2.39,110.62,99.43,12.11,18190,119858.7,7.95
+51.01,Bali,Kabupaten Jembrana,Kabupaten,114.6604,-8.2938,open dumping,34.59,164.0,4,329703,4.33,109.62,96.79,8.94,13590,18236.31,5.33
+51.02,Bali,Kabupaten Tabanan,Kabupaten,115.0597,-8.4444,open dumping,9.39,239.0,48,470510,4.23,114.06,98.48,9.82,16397,29983.84,6.24
+51.03,Bali,Kabupaten Badung,Kabupaten,115.2051,-8.5399,open dumping,17.03,876.0,98,578791,1.9,123.26,100.0,11.27,19655,81663.17,3.5
+51.04,Bali,Kabupaten Gianyar,Kabupaten,115.2808,-8.4665,open dumping,30.67,562.0,161,533046,3.71,113.32,99.38,10.16,16674,36116.87,12.2
+51.05,Bali,Kabupaten Klungkung,Kabupaten,115.5394,-8.7454,open dumping,58.13,112.0,29,210360,5.18,120.35,99.57,8.98,13541,12003.73,9.63
+51.06,Bali,Kabupaten Bangli,Kabupaten,115.3642,-8.3453,open dumping,27.45,114.0,198,263972,4.83,119.11,94.64,8.03,12982,9155.0,7.84
+51.07,Bali,Kabupaten Karangasem,Kabupaten,115.5474,-8.3599,open dumping,23.48,281.0,19,506755,6.4,117.08,94.9,6.99,12167,21804.41,4.02
+51.08,Bali,Kabupaten Buleleng,Kabupaten,114.9932,-8.2269,open dumping,12.68,414.0,107,825944,5.2,115.3,95.8,8.17,15336,45120.51,6.69
+51.71,Bali,Kota Denpasar,Kota,115.223,-8.6842,open dumping,10.73,1033.0,338,769162,2.16,124.99,99.92,11.88,21841,71099.12,6.53
+52.01,Nusa Tenggara Barat,Kabupaten Lombok Barat,Kabupaten,116.1278,-8.6487,controlled landfill,28.88,305.0,3,787339,11.9,103.59,80.76,7.47,12913,20583.19,4.44
+52.02,Nusa Tenggara Barat,Kabupaten Lombok Tengah,Kabupaten,116.2934,-8.6778,controlled landfill,38.75,451.0,5,1149627,10.68,99.65,86.45,7.4,12192,24165.32,3.34
+52.03,Nusa Tenggara Barat,Kabupaten Lombok Timur,Kabupaten,116.5134,-8.58,controlled landfill,25.31,583.0,25,1460017,13.53,102.77,89.43,7.96,11028,28234.56,4.28
+52.04,Nusa Tenggara Barat,Kabupaten Sumbawa,Kabupaten,117.5247,-8.7331,open dumping,3.09,290.0,1,550684,11.79,94.84,92.7,9.19,10860,19753.29,1.75
+52.05,Nusa Tenggara Barat,Kabupaten Dompu,Kabupaten,118.3409,-8.527,open dumping,1.15,113.0,46,258349,11.15,104.51,86.46,9.69,10594,9705.25,2.28
+52.06,Nusa Tenggara Barat,Kabupaten Bima,Kabupaten,118.7653,-8.5719,open dumping,1.47,245.0,3,559349,12.59,105.44,89.09,8.92,10210,15612.85,2.09
+52.07,Nusa Tenggara Barat,Kabupaten Sumbawa Barat,Kabupaten,116.9331,-8.8053,open dumping,12.15,64.0,2,160732,10.98,100.32,98.05,9.65,13403,37349.02,10.46
+52.08,Nusa Tenggara Barat,Kabupaten Lombok Utara,Kabupaten,116.2921,-8.3638,open dumping,12.85,105.0,2,268761,20.74,96.81,87.69,6.76,10880,6371.54,1.31
+52.71,Nusa Tenggara Barat,Kota Mataram,Kota,116.1122,-8.5809,controlled landfill,93.35,305.0,27,452410,7.15,105.34,92.05,10.22,17190,26069.8,10.19
+52.72,Nusa Tenggara Barat,Kota Bima,Kota,118.7581,-8.4149,open dumping,15.14,83.0,10,168060,7.33,107.27,92.87,11.28,13100,5641.13,3.23
+53.01,Nusa Tenggara Timur,Kabupaten Kupang,Kabupaten,123.8787,-9.8461,tidak memiliki tpa,52.32,156.0,0,386353,20.32,82.54,77.12,7.97,9078,10927.01,1.97
+53.02,Nusa Tenggara Timur,Kabupaten Timor Tengah Selatan,Kabupaten,124.4314,-9.8455,open dumping,53.06,196.0,2,494692,24.5,89.79,71.13,7.57,8249,10961.27,0.67
+53.03,Nusa Tenggara Timur,Kabupaten Timor Tengah Utara,Kabupaten,124.6263,-9.3378,tidak memiliki tpa,49.06,106.0,0,283855,20.17,76.97,84.31,8.47,7571,5527.98,1.35
+53.04,Nusa Tenggara Timur,Kabupaten Belu,Kabupaten,124.9069,-9.1836,open dumping,31.8,93.0,1,245054,12.79,75.66,86.89,7.81,8609,6434.01,1.45
+53.05,Nusa Tenggara Timur,Kabupaten Alor,Kabupaten,124.7693,-8.2859,open dumping,25.17,93.0,0,231970,18.29,95.23,88.39,8.78,8280,4290.08,1.56
+53.06,Nusa Tenggara Timur,Kabupaten Flores Timur,Kabupaten,123.1614,-8.336,open dumping,36.74,117.0,1,300997,10.88,100.57,95.13,8.2,8910,6977.95,1.13
+53.07,Nusa Tenggara Timur,Kabupaten Sikka,Kabupaten,122.0871,-8.5792,open dumping,23.14,139.0,0,350343,11.25,95.56,87.12,7.3,9471,7299.29,2.01
+53.08,Nusa Tenggara Timur,Kabupaten Ende,Kabupaten,121.7157,-8.6507,open dumping,42.98,114.0,0,286911,21.31,88.59,94.12,8.66,10401,8587.42,2.43
+53.09,Nusa Tenggara Timur,Kabupaten Ngada,Kabupaten,121.0051,-8.6497,controlled landfill,68.35,70.0,1,178843,11.22,78.64,94.51,8.9,10134,4775.89,1.63
+53.10,Nusa Tenggara Timur,Kabupaten Manggarai,Kabupaten,120.4109,-8.5813,open dumping,30.61,136.0,0,345826,18.1,92.6,69.37,8.33,8667,6379.84,0.48
+53.11,Nusa Tenggara Timur,Kabupaten Sumba Timur,Kabupaten,120.1587,-9.7988,open dumping,22.33,111.0,0,266655,25.64,90.03,70.1,8.15,10822,8518.15,1.74
+53.12,Nusa Tenggara Timur,Kabupaten Sumba Barat,Kabupaten,119.4362,-9.6004,open dumping,16.1,78.0,0,160172,26.47,90.75,62.82,7.53,8807,3250.46,2.04
+53.13,Nusa Tenggara Timur,Kabupaten Lembata,Kabupaten,123.5292,-8.3893,controlled landfill,40.18,61.0,0,147202,23.27,92.98,92.61,8.5,8706,2462.84,0.23
+53.14,Nusa Tenggara Timur,Kabupaten Rote Ndao,Kabupaten,123.1859,-10.7082,open dumping,30.13,60.0,0,157788,24.37,101.5,88.19,7.89,7942,4335.48,1.42
+53.15,Nusa Tenggara Timur,Kabupaten Manggarai Barat,Kabupaten,120.0833,-8.5537,open dumping,41.81,118.0,1,287142,16.09,97.57,84.76,8.55,8506,5002.2,0.62
+53.16,Nusa Tenggara Timur,Kabupaten Nagekeo,Kabupaten,121.271,-8.6741,tidak memiliki tpa,58.78,66.0,0,172974,12.18,83.5,93.58,8.59,9404,3052.17,1.96
+53.17,Nusa Tenggara Timur,Kabupaten Sumba Tengah,Kabupaten,119.6687,-9.6225,tidak memiliki tpa,38.98,37.0,0,96036,29.23,91.1,62.31,7.78,7235,1664.63,0.74
+53.18,Nusa Tenggara Timur,Kabupaten Sumba Barat Daya,Kabupaten,119.1662,-9.516,open dumping,32.49,129.0,0,342287,25.66,91.24,58.48,6.5,7866,5287.21,0.95
+53.19,Nusa Tenggara Timur,Kabupaten Manggarai Timur,Kabupaten,120.6946,-8.5868,controlled landfill,59.61,118.0,0,306838,23.51,91.5,64.18,8.32,6930,4591.58,0.61
+53.20,Nusa Tenggara Timur,Kabupaten Sabu Raijua,Kabupaten,121.9038,-10.506,tidak memiliki tpa,21.17,28.0,0,97742,27.18,104.15,86.96,7.19,6765,1921.99,1.65
+53.21,Nusa Tenggara Timur,Kabupaten Malaka,Kabupaten,124.8599,-9.5576,open dumping,32.0,77.0,0,198496,13.52,76.22,75.48,7.48,7355,4049.81,2.1
+53.71,Nusa Tenggara Timur,Kota Kupang,Kota,123.6016,-10.1973,open dumping,13.32,237.0,17,490393,7.57,80.98,93.47,11.68,14447,33531.79,1.72
+61.01,Kalimantan Barat,Kabupaten Sambas,Kabupaten,109.3703,1.4618,open dumping,2.07,329.0,4,667834,6.37,111.71,94.56,7.3,12409,30966.25,12.04
+61.02,Kalimantan Barat,Kabupaten Mempawah,Kabupaten,109.1098,0.3463,open dumping,0.0,82.0,1,324456,4.49,105.65,90.04,7.41,9904,13837.04,29.61
+61.03,Kalimantan Barat,Kabupaten Sanggau,Kabupaten,110.5471,0.34,open dumping,0.0,254.0,1,522799,4.61,110.98,80.3,7.97,10561,29429.42,14.53
+61.04,Kalimantan Barat,Kabupaten Ketapang,Kabupaten,110.4682,-1.6785,open dumping,0.64,296.0,4,613999,8.44,108.35,91.0,8.27,11289,44678.1,15.38
+61.05,Kalimantan Barat,Kabupaten Sintang,Kabupaten,111.5635,0.2029,open dumping,3.4,217.0,1,454581,7.93,115.67,82.87,7.87,10449,22556.66,9.04
+61.06,Kalimantan Barat,Kabupaten Kapuas Hulu,Kabupaten,112.7917,0.8284,open dumping,0.91,110.0,0,272260,6.86,120.87,83.98,8.05,9243,15561.58,10.39
+61.07,Kalimantan Barat,Kabupaten Bengkayang,Kabupaten,109.7573,1.0311,open dumping,0.0,120.0,0,312147,5.83,108.8,88.34,7.63,11009,13324.48,9.44
+61.08,Kalimantan Barat,Kabupaten Landak,Kabupaten,109.7093,0.5116,open dumping,0.45,166.0,0,429744,8.9,112.08,76.31,7.77,9684,16278.61,11.33
+61.09,Kalimantan Barat,Kabupaten Sekadau,Kabupaten,110.942,0.0442,open dumping,1.05,90.0,0,227866,5.61,114.35,85.31,7.68,9198,10281.26,5.49
+61.10,Kalimantan Barat,Kabupaten Melawi,Kabupaten,111.6567,-0.7235,open dumping,5.78,97.0,0,250492,10.51,117.62,80.1,8.22,10126,7817.04,6.96
+61.11,Kalimantan Barat,Kabupaten Kayong Utara,Kabupaten,110.0546,-1.0387,open dumping,0.0,68.0,0,139479,8.75,108.11,87.61,6.57,9658,6382.19,9.64
+61.12,Kalimantan Barat,Kabupaten Kubu Raya,Kabupaten,109.5231,-0.3347,open dumping,0.0,443.0,10,670755,3.99,107.79,90.02,7.59,10884,44902.98,33.81
+61.71,Kalimantan Barat,Kota Pontianak,Kota,109.3246,-0.012,open dumping,25.19,412.0,18,690969,4.0,104.99,98.93,10.69,17325,55426.78,16.04
+61.72,Kalimantan Barat,Kota Singkawang,Kota,109.012,0.8708,open dumping,11.87,97.0,2,257574,4.28,109.01,96.08,8.59,13855,15177.83,14.34
+62.01,Kalimantan Tengah,Kabupaten Kotawaringin Barat,Kabupaten,111.6517,-2.4784,controlled landfill,69.67,141.0,19,288560,4.27,108.15,94.37,9.07,15003,34636.56,28.06
+62.02,Kalimantan Tengah,Kabupaten Kotawaringin Timur,Kabupaten,112.7894,-2.2319,open dumping,2.67,245.0,0,457424,5.83,108.36,83.44,8.42,13745,42104.86,23.43
+62.03,Kalimantan Tengah,Kabupaten Kapuas,Kabupaten,114.3365,-1.9229,controlled landfill,11.54,215.0,2,439795,5.48,103.64,69.65,8.11,12923,27038.83,13.94
+62.04,Kalimantan Tengah,Kabupaten Barito Selatan,Kabupaten,114.7796,-1.9456,open dumping,1.89,68.0,2,138163,4.94,112.04,68.44,9.36,13214,9378.75,5.24
+62.05,Kalimantan Tengah,Kabupaten Barito Utara,Kabupaten,115.0349,-0.7567,open dumping,1.68,65.0,2,166579,5.52,104.37,85.04,8.94,12011,14586.66,9.43
+62.06,Kalimantan Tengah,Kabupaten Katingan,Kabupaten,113.3343,-1.8573,open dumping,1.31,68.0,2,176764,5.3,110.89,87.39,8.97,12281,12745.77,16.76
+62.07,Kalimantan Tengah,Kabupaten Seruyan,Kabupaten,112.1722,-2.0964,open dumping,0.07,87.0,1,180308,6.72,118.43,76.46,8.16,10934,13684.53,32.0
+62.08,Kalimantan Tengah,Kabupaten Sukamara,Kabupaten,111.1754,-2.5504,controlled landfill,69.58,27.0,0,70142,4.02,120.69,88.48,8.38,10618,7066.1,20.35
+62.09,Kalimantan Tengah,Kabupaten Lamandau,Kabupaten,111.426,-1.7672,open dumping,1.12,43.0,3,106700,3.33,113.85,91.96,8.9,12918,8852.38,16.23
+62.10,Kalimantan Tengah,Kabupaten Gunung Mas,Kabupaten,113.572,-0.9883,open dumping,0.0,67.0,0,150923,5.48,117.19,82.0,9.45,12708,10726.92,7.48
+62.11,Kalimantan Tengah,Kabupaten Pulang Pisau,Kabupaten,114.0403,-2.476,open dumping,0.9,72.0,2,142028,4.79,104.97,71.63,8.48,11894,8257.92,10.68
+62.12,Kalimantan Tengah,Kabupaten Murung Raya,Kabupaten,114.1579,-0.0418,controlled landfill,21.09,62.0,0,121996,6.19,123.54,80.76,8.13,12047,12378.36,4.53
+62.13,Kalimantan Tengah,Kabupaten Barito Timur,Kabupaten,115.1725,-2.0139,open dumping,2.33,73.0,1,121622,6.1,103.81,90.62,9.81,13343,11304.92,8.74
+62.71,Kalimantan Tengah,Kota Palangkaraya,Kota,113.7151,-1.9609,controlled landfill,75.19,162.0,33,318540,3.62,108.46,94.99,11.71,16033,28273.64,9.41
+63.01,Kalimantan Selatan,Kabupaten Tanah Laut,Kabupaten,114.9857,-3.8339,controlled landfill,28.56,146.0,15,372716,3.0,105.63,79.12,8.19,13251,22772.9,11.23
+63.02,Kalimantan Selatan,Kabupaten Kotabaru,Kabupaten,115.9707,-2.7917,open dumping,8.35,132.0,3,352736,4.39,105.59,80.87,7.84,13424,40064.39,28.69
+63.03,Kalimantan Selatan,Kabupaten Banjar,Kabupaten,115.0319,-3.2858,open dumping,51.3,365.0,88,618481,2.74,106.69,84.44,8.16,14587,25600.21,6.68
+63.04,Kalimantan Selatan,Kabupaten Barito Kuala,Kabupaten,114.679,-3.0397,open dumping,30.24,100.0,76,340257,4.31,109.73,63.05,8.18,11641,12199.11,14.75
+63.05,Kalimantan Selatan,Kabupaten Tapin,Kabupaten,114.9874,-2.8486,open dumping,3.77,76.0,9,203482,2.91,110.59,86.05,8.45,13605,15330.95,4.37
+63.06,Kalimantan Selatan,Kabupaten Hulu Sungai Selatan,Kabupaten,115.1556,-2.7103,controlled landfill,55.07,119.0,28,244223,3.12,108.03,87.41,8.19,14803,10620.48,7.62
+63.07,Kalimantan Selatan,Kabupaten Hulu Sungai Tengah,Kabupaten,115.4912,-2.5889,controlled landfill,52.0,135.0,10,273672,5.03,105.23,90.01,8.47,13822,10194.43,10.66
+63.08,Kalimantan Selatan,Kabupaten Hulu Sungai Utara,Kabupaten,115.1587,-2.4284,controlled landfill,33.69,119.0,6,242092,4.81,108.42,96.61,8.24,11306,7160.07,8.28
+63.09,Kalimantan Selatan,Kabupaten Tabalong,Kabupaten,115.5213,-1.8446,controlled landfill,66.31,139.0,14,273602,4.67,108.43,97.57,9.63,13746,34197.79,6.19
+63.10,Kalimantan Selatan,Kabupaten Tanah Bumbu,Kabupaten,115.7048,-3.444,controlled landfill,73.16,176.0,31,352072,3.13,105.26,92.31,8.51,13614,38332.07,8.61
+63.11,Kalimantan Selatan,Kabupaten Balangan,Kabupaten,115.6342,-2.2732,controlled landfill,66.68,69.0,45,142029,4.64,111.29,95.58,8.56,12791,22942.05,1.31
+63.71,Kalimantan Selatan,Kota Banjarmasin,Kota,114.589,-3.3271,open dumping,2.2,477.0,8,672668,4.52,104.69,90.02,10.59,16199,49471.89,16.29
+63.72,Kalimantan Selatan,Kota Banjarbaru,Kota,114.7905,-3.4861,open dumping,10.97,200.0,24,284079,3.44,105.94,94.17,11.24,15745,15505.28,6.67
+64.01,Kalimantan Timur,Kabupaten Paser,Kabupaten,116.0063,-1.6948,controlled landfill,73.49,128.0,28,292393,8.13,127.63,87.67,9.13,13279,56999.99,7.77
+64.02,Kalimantan Timur,Kabupaten Kutai Kartanegara,Kabupaten,116.1572,0.1946,open dumping,7.31,373.0,54,897918,6.72,126.09,88.53,9.51,13849,210653.44,6.0
+64.03,Kalimantan Timur,Kabupaten Berau,Kabupaten,117.2633,1.7579,open dumping,10.86,150.0,12,268689,4.44,117.86,90.36,9.8,14909,51306.61,5.41
+64.07,Kalimantan Timur,Kabupaten Kutai Barat,Kabupaten,115.7573,-0.4261,open dumping,1.87,93.0,6,181813,8.72,137.21,92.82,9.13,12725,41406.45,7.0
+64.08,Kalimantan Timur,Kabupaten Kutai Timur,Kabupaten,117.0044,0.9507,open dumping,1.52,224.0,48,477695,8.07,136.21,91.65,9.71,13202,152913.83,5.66
+64.09,Kalimantan Timur,Kabupaten Penajam Paser Utara,Kabupaten,116.5695,-1.1932,controlled landfill,69.55,101.0,92,523288,5.78,126.31,94.23,8.73,13987,25525.6,9.21
+64.11,Kalimantan Timur,Kabupaten Mahakam Ulu,Kabupaten,115.3237,0.6099,tidak memiliki tpa,0.0,19.0,0,35245,10.09,145.31,68.72,8.93,9843,4122.25,0.47
+64.71,Kalimantan Timur,Kota Balikpapan,Kota,116.8989,-1.1569,sanitary landfill,99.46,541.0,169,735912,1.97,115.63,95.04,11.26,18067,169316.6,50.43
+64.72,Kalimantan Timur,Kota Samarinda,Kota,117.1596,-0.5325,open dumping,0.36,608.0,74,872306,3.45,112.38,97.91,11.05,16890,106624.81,7.07
+65.01,Kalimantan Utara,Kabupaten Bulungan,Kabupaten,117.0701,2.7669,controlled landfill,52.3,88.0,0,164536,7.26,114.04,94.01,9.43,11479,27606.37,22.69
+65.02,Kalimantan Utara,Kabupaten Malinau,Kabupaten,115.703,2.6358,open dumping,0.97,34.0,2,88445,5.56,109.63,90.52,9.65,11991,18842.47,2.17
+65.03,Kalimantan Utara,Kabupaten Nunukan,Kabupaten,116.989,3.9032,controlled landfill,37.89,46.0,6,216970,5.27,108.16,78.38,8.6,9151,42735.54,7.18
+65.04,Kalimantan Utara,Kabupaten Tana Tidung,Kabupaten,116.9378,3.5375,controlled landfill,68.53,12.0,1,29486,4.56,113.24,97.88,9.45,9369,9759.98,3.12
+65.71,Kalimantan Utara,Kota Tarakan,Kota,117.5938,3.354,open dumping,17.88,179.0,3,259336,5.03,112.07,84.93,10.47,13654,59829.36,10.67
+71.01,Sulawesi Utara,Kabupaten Bolaang Mongondow,Kabupaten,124.0004,0.71,open dumping,0.89,129.0,1,261398,6.98,97.2,74.31,8.5,12199,12539.06,6.98
+71.02,Sulawesi Utara,Kabupaten Minahasa,Kabupaten,124.8939,1.2178,open dumping,0.36,177.0,3,356624,5.88,101.0,90.26,10.37,14353,26178.62,8.05
+71.03,Sulawesi Utara,Kabupaten Kepulauan Sangihe,Kabupaten,125.5402,3.5687,controlled landfill,46.19,56.0,1,144408,10.91,111.88,85.43,8.94,13309,6798.69,4.79
+71.04,Sulawesi Utara,Kabupaten Kepulauan Talaud,Kabupaten,126.8101,4.268,open dumping,0.0,40.0,0,100244,8.34,127.93,95.15,10.15,10452,3398.5,1.82
+71.05,Sulawesi Utara,Kabupaten Minahasa Selatan,Kabupaten,124.4396,1.0706,open dumping,3.06,98.0,3,243684,8.26,98.34,92.32,9.7,13529,13730.75,14.76
+71.06,Sulawesi Utara,Kabupaten Minahasa Utara,Kabupaten,125.0015,1.5243,open dumping,0.66,120.0,0,237708,6.05,101.3,90.0,10.48,13420,22365.81,15.41
+71.07,Sulawesi Utara,Kabupaten Minahasa Tenggara,Kabupaten,124.7348,0.9882,controlled landfill,59.45,48.0,1,122605,10.31,97.08,89.67,9.31,12503,7994.48,5.97
+71.08,Sulawesi Utara,Kabupaten Bolaang Mongondow Utara,Kabupaten,123.4761,0.7709,open dumping,0.44,34.0,1,89348,7.15,95.03,77.4,8.64,10861,3861.01,3.49
+71.09,Sulawesi Utara,Kabupaten Kepulauan Siau Tagulandang Biaro,Kabupaten,125.4209,2.3372,open dumping,0.04,28.0,1,74938,8.32,109.82,97.33,9.65,9603,3705.94,0.94
+71.10,Sulawesi Utara,Kabupaten Bolaang Mongondow Timur,Kabupaten,124.4851,0.7101,tidak memiliki tpa,0.0,129.0,0,94242,5.32,101.05,76.72,8.32,10958,4643.86,1.39
+71.11,Sulawesi Utara,Kabupaten Bolaang Mongondow Selatan,Kabupaten,124.207,0.4539,controlled landfill,10.45,30.0,0,74490,10.52,94.67,76.65,8.57,11061,3222.31,0.78
+71.71,Sulawesi Utara,Kota Manado,Kota,124.8754,1.4912,open dumping,4.57,296.0,58,463564,4.99,102.34,90.82,11.53,16240,57496.65,4.0
+71.72,Sulawesi Utara,Kota Bitung,Kota,125.1596,1.4888,open dumping,4.94,129.0,4,239840,5.81,96.08,92.71,10.22,14403,27403.71,39.33
+71.73,Sulawesi Utara,Kota Tomohon,Kota,124.8084,1.3624,controlled landfill,84.34,52.0,0,105651,4.86,99.96,94.99,11.05,13956,6386.85,6.97
+71.74,Sulawesi Utara,Kota Kotamobagu,Kota,124.3207,0.6998,open dumping,5.05,65.0,1,131721,5.14,101.29,76.74,10.37,12999,5646.99,4.41
+72.01,Sulawesi Tengah,Kabupaten Banggai,Kabupaten,122.3205,-1.0912,open dumping,0.7,189.0,1,385116,6.23,106.05,86.02,9.24,11409,44528.03,27.8
+72.02,Sulawesi Tengah,Kabupaten Poso,Kabupaten,120.5381,-1.6726,tidak terisi,30.09,128.0,0,258768,12.9,97.44,91.93,10.09,10687,13817.09,1.39
+72.03,Sulawesi Tengah,Kabupaten Donggala,Kabupaten,119.6765,-1.0492,controlled landfill,24.81,157.0,3,316206,14.66,85.83,67.25,8.32,9593,18222.02,1.92
+72.04,Sulawesi Tengah,Kabupaten Toli Toli,Kabupaten,120.8666,0.9682,open dumping,2.03,118.0,0,238049,12.2,86.64,70.74,9.23,9835,11900.53,2.01
+72.05,Sulawesi Tengah,Kabupaten Buol,Kabupaten,121.5481,0.9953,open dumping,2.13,77.0,0,155929,12.48,92.76,78.77,9.5,9885,8652.51,13.05
+72.06,Sulawesi Tengah,Kabupaten Morowali,Kabupaten,121.8852,-2.7013,controlled landfill,89.72,87.0,21,178654,10.38,106.02,78.66,9.4,13184,188862.05,77.14
+72.07,Sulawesi Tengah,Kabupaten Banggai Kepulauan,Kabupaten,123.3471,-1.401,open dumping,0.05,61.0,0,126865,11.49,93.12,77.86,8.89,9158,5887.34,2.44
+72.08,Sulawesi Tengah,Kabupaten Parigi Moutong,Kabupaten,119.9655,-0.2397,controlled landfill,12.93,232.0,5,469668,13.51,90.2,72.45,8.08,11782,25512.38,2.33
+72.09,Sulawesi Tengah,Kabupaten Tojo Una Una,Kabupaten,121.6414,-1.2336,controlled landfill,11.88,86.0,0,174355,14.67,83.9,72.21,8.88,9584,8035.37,6.11
+72.10,Sulawesi Tengah,Kabupaten Sigi,Kabupaten,119.929,-1.4597,controlled landfill,31.41,139.0,5,276556,10.47,87.18,80.21,9.34,10022,13589.21,1.96
+72.11,Sulawesi Tengah,Kabupaten Banggai Laut,Kabupaten,123.5355,-1.586,open dumping,1.94,31.0,0,75832,12.71,90.73,71.01,8.77,9522,3530.44,2.89
+72.12,Sulawesi Tengah,Kabupaten Morowali Utara,Kabupaten,121.1289,-1.8461,tidak memiliki tpa,0.39,75.0,0,131353,10.38,98.28,86.88,9.45,10668,37856.79,41.43
+72.71,Sulawesi Tengah,Kota Palu,Kota,119.9571,-0.817,controlled landfill,96.61,218.0,12,402417,5.26,89.57,90.01,12.07,16810,35129.83,5.81
+73.01,Sulawesi Selatan,Kabupaten Kepulauan Selayar,Kabupaten,120.9376,-7.2943,open dumping,1.45,72.0,0,145776,10.61,106.04,90.41,8.86,11047,8958.66,3.01
+73.02,Sulawesi Selatan,Kabupaten Bulukumba,Kabupaten,120.2448,-5.4402,tidak terisi,22.1,192.0,0,463164,6.06,95.16,89.88,8.81,12858,21625.16,7.06
+73.03,Sulawesi Selatan,Kabupaten Bantaeng,Kabupaten,119.9873,-5.4569,controlled landfill,55.63,109.0,42,209844,7.68,96.17,80.35,7.58,13770,14247.82,8.89
+73.04,Sulawesi Selatan,Kabupaten Jeneponto,Kabupaten,119.6069,-5.54,open dumping,0.08,212.0,4,427667,11.42,97.33,89.76,7.09,11300,14441.63,3.26
+73.05,Sulawesi Selatan,Kabupaten Takalar,Kabupaten,119.4544,-5.439,open dumping,1.07,159.0,0,325192,7.27,94.7,97.53,8.04,12486,14390.57,4.93
+73.06,Sulawesi Selatan,Kabupaten Gowa,Kabupaten,119.7657,-5.3263,open dumping,0.25,403.0,79,839803,6.64,94.64,98.48,8.55,11513,34196.68,7.72
+73.07,Sulawesi Selatan,Kabupaten Sinjai,Kabupaten,120.1358,-5.177,open dumping,9.42,138.0,6,276173,7.41,95.14,89.91,8.18,11543,17618.2,2.74
+73.08,Sulawesi Selatan,Kabupaten Bone,Kabupaten,120.0986,-4.6712,controlled landfill,73.1,414.0,78,844021,9.13,102.72,97.58,7.95,11094,54209.29,7.26
+73.09,Sulawesi Selatan,Kabupaten Maros,Kabupaten,119.6909,-4.9702,controlled landfill,52.54,207.0,10,424592,8.9,95.61,97.85,8.41,13288,29910.42,14.19
+73.10,Sulawesi Selatan,Kabupaten Pangkajene dan Kepulauan,Kabupaten,119.5965,-4.7432,controlled landfill,52.74,145.0,7,366192,11.6,94.8,92.97,8.49,13700,37972.39,42.42
+73.11,Sulawesi Selatan,Kabupaten Barru,Kabupaten,119.6809,-4.428,controlled landfill,63.28,79.0,1,191690,8.0,90.91,98.06,8.94,12917,10740.51,5.41
+73.12,Sulawesi Selatan,Kabupaten Soppeng,Kabupaten,119.9177,-4.3062,controlled landfill,70.96,121.0,60,241460,6.65,100.57,93.08,8.8,11401,17397.8,11.97
+73.13,Sulawesi Selatan,Kabupaten Wajo,Kabupaten,120.1223,-3.9756,controlled landfill,58.75,205.0,9,393747,5.86,99.15,95.66,7.73,14482,28755.53,4.79
+73.14,Sulawesi Selatan,Kabupaten Sidenreng Rappang,Kabupaten,120.0152,-3.8019,controlled landfill,71.49,165.0,39,336245,4.91,99.63,98.4,8.58,14081,21727.93,14.09
+73.15,Sulawesi Selatan,Kabupaten Pinrang,Kabupaten,119.6119,-3.6195,controlled landfill,66.8,239.0,19,435066,8.38,95.71,93.78,8.75,13947,28756.99,6.45
+73.16,Sulawesi Selatan,Kabupaten Enrekang,Kabupaten,119.8831,-3.5306,controlled landfill,43.48,93.0,2,245256,10.73,102.82,97.1,9.48,12942,11341.4,15.19
+73.17,Sulawesi Selatan,Kabupaten Luwu,Kabupaten,120.2213,-3.355,open dumping,0.1,192.0,4,394206,10.97,104.76,94.26,9.16,12106,24699.39,5.2
+73.18,Sulawesi Selatan,Kabupaten Tana Toraja,Kabupaten,119.7645,-3.0654,open dumping,66.11,129.0,3,298208,10.54,111.9,93.67,9.13,8994,10923.13,7.57
+73.22,Sulawesi Selatan,Kabupaten Luwu Utara,Kabupaten,120.1366,-2.4449,open dumping,1.18,167.0,0,345321,10.74,105.83,95.66,8.74,13881,22042.0,4.48
+73.24,Sulawesi Selatan,Kabupaten Luwu Timur,Kabupaten,121.0882,-2.5168,controlled landfill,79.15,162.0,15,321021,5.79,111.85,90.28,9.12,14750,31649.16,3.8
+73.26,Sulawesi Selatan,Kabupaten Toraja Utara,Kabupaten,119.8425,-2.8794,controlled landfill,35.04,133.0,2,286668,10.05,108.68,95.19,8.82,10282,14288.46,7.71
+73.71,Sulawesi Selatan,Kota Makassar,Kota,119.4632,-5.1402,open dumping,7.84,1034.0,348,1482753,4.43,94.6,92.2,11.71,19340,261375.69,19.12
+73.72,Sulawesi Selatan,Kota Pare Pare,Kota,119.6622,-4.026,controlled landfill,98.57,82.0,12,165845,4.44,96.7,98.7,11.12,15830,10624.01,2.09
+73.73,Sulawesi Selatan,Kota Palopo,Kota,120.1328,-2.9699,open dumping,5.69,91.0,33,201386,7.18,101.94,96.52,11.18,15371,11787.5,2.54
+74.01,Sulawesi Tenggara,Kabupaten Kolaka,Kabupaten,121.6925,-4.0974,controlled landfill,65.4,126.0,0,254270,10.19,93.22,96.47,9.87,14534,40885.81,7.1
+74.02,Sulawesi Tenggara,Kabupaten Konawe,Kabupaten,121.6494,-3.5175,tidak terisi,14.09,133.0,0,282999,12.78,92.95,90.9,10.16,12245,24076.6,55.67
+74.03,Sulawesi Tenggara,Kabupaten Muna,Kabupaten,122.6985,-4.9238,open dumping,3.8,114.0,1,234539,12.4,95.04,87.95,8.94,9949,10090.13,4.37
+74.04,Sulawesi Tenggara,Kabupaten Buton,Kabupaten,122.9491,-5.349,open dumping,0.0,61.0,0,125654,13.46,104.13,85.01,9.02,8953,5575.58,3.4
+74.05,Sulawesi Tenggara,Kabupaten Konawe Selatan,Kabupaten,122.4551,-4.2511,controlled landfill,9.91,163.0,0,340022,11.18,96.15,93.99,9.14,11103,19224.78,2.08
+74.06,Sulawesi Tenggara,Kabupaten Bombana,Kabupaten,121.7576,-4.6385,controlled landfill,25.35,84.0,0,165590,10.14,96.7,88.7,8.63,10265,9754.81,3.59
+74.07,Sulawesi Tenggara,Kabupaten Wakatobi,Kabupaten,123.5909,-5.3242,open dumping,32.04,59.0,22,121788,13.4,115.91,87.76,8.8,11626,6494.66,4.05
+74.08,Sulawesi Tenggara,Kabupaten Kolaka Utara,Kabupaten,121.1016,-3.2569,controlled landfill,22.17,72.0,1,154176,12.94,93.65,93.77,9.07,12518,13243.64,0.95
+74.09,Sulawesi Tenggara,Kabupaten Konawe Utara,Kabupaten,121.9789,-3.4571,open dumping,0.0,39.0,0,76966,11.89,96.84,88.36,10.05,11537,6164.67,0.77
+74.10,Sulawesi Tenggara,Kabupaten Buton Utara,Kabupaten,122.9967,-4.7479,open dumping,0.0,37.0,0,71406,13.22,108.53,79.12,9.64,9573,4569.87,5.65
+74.11,Sulawesi Tenggara,Kabupaten Kolaka Timur,Kabupaten,121.7389,-3.8083,controlled landfill,9.26,65.0,0,131041,12.57,95.04,97.55,8.66,9795,6541.92,3.22
+74.12,Sulawesi Tenggara,Kabupaten Konawe Kepulauan,Kabupaten,123.0977,-4.1094,tidak memiliki tpa,0.0,22.0,0,41021,14.42,99.72,76.23,9.98,8662,2177.84,3.45
+74.13,Sulawesi Tenggara,Kabupaten Muna Barat,Kabupaten,122.4647,-4.7876,tidak memiliki tpa,0.0,37.0,0,94305,12.83,103.45,80.16,8.67,9278,3766.14,3.25
+74.14,Sulawesi Tenggara,Kabupaten Buton Tengah,Kabupaten,122.3949,-5.2882,tidak memiliki tpa,0.0,60.0,0,124926,13.4,106.58,90.62,7.73,9156,3415.06,5.27
+74.15,Sulawesi Tenggara,Kabupaten Buton Selatan,Kabupaten,122.6914,-5.5921,open dumping,0.0,51.0,0,104395,13.64,102.79,90.46,8.03,9120,4110.74,3.34
+74.71,Sulawesi Tenggara,Kota Kendari,Kota,122.5347,-3.9885,open dumping,53.1,189.0,41,383708,4.18,90.98,95.81,12.83,16629,32128.56,6.92
+74.72,Sulawesi Tenggara,Kota Bau Bau,Kota,122.702,-5.4254,controlled landfill,98.77,82.0,2,173182,6.83,103.73,97.32,11.47,12700,12969.72,3.49
+75.01,Gorontalo,Kabupaten Gorontalo,Kabupaten,122.8027,0.7039,controlled landfill,21.37,169.0,1,417661,14.89,92.0,82.84,8.15,11804,18504.77,5.16
+75.02,Gorontalo,Kabupaten Boalemo,Kabupaten,122.3408,0.6834,open dumping,0.0,76.0,0,157072,16.37,104.46,75.63,7.33,11225,7505.21,1.91
+75.03,Gorontalo,Kabupaten Bone Bolango,Kabupaten,123.3123,0.5526,controlled landfill,48.65,57.0,1,174793,13.16,91.99,85.45,8.63,12450,6488.8,6.78
+75.04,Gorontalo,Kabupaten Pohuwato,Kabupaten,121.6438,0.7225,controlled landfill,46.17,64.0,7,157527,15.24,100.69,83.26,7.8,12542,9500.96,9.11
+75.05,Gorontalo,Kabupaten Gorontalo Utara,Kabupaten,123.0397,0.8733,open dumping,0.0,67.0,0,136881,15.89,90.23,84.8,7.63,11260,4783.8,2.74
+75.71,Gorontalo,Kota Gorontalo,Kota,123.057,0.5552,controlled landfill,66.04,143.0,2,212514,5.31,88.85,94.8,10.75,14938,12126.18,5.79
+76.01,Sulawesi Barat,Kabupaten Pasangkayu,Kabupaten,119.3905,-1.3221,open dumping,20.59,82.0,15,210278,4.96,98.4,84.15,8.46,12859,18418.4,27.51
+76.02,Sulawesi Barat,Kabupaten Mamuju,Kabupaten,119.3933,-2.5584,open dumping,5.15,149.0,23,306597,6.99,89.46,85.29,8.85,10915,17537.18,4.89
+76.03,Sulawesi Barat,Kabupaten Mamasa,Kabupaten,119.3241,-3.0094,open dumping,0.29,84.0,0,178098,13.66,106.19,74.49,8.58,9068,4089.68,5.61
+76.04,Sulawesi Barat,Kabupaten Polewali Mandar,Kabupaten,119.1352,-3.2872,tidak memiliki tpa,5.41,246.0,37,513066,14.02,81.43,90.48,8.17,10311,19306.48,7.03
+76.05,Sulawesi Barat,Kabupaten Majene,Kabupaten,118.8819,-3.2646,open dumping,1.04,96.0,4,188857,12.98,84.44,87.63,9.81,11660,7050.45,6.21
+76.06,Sulawesi Barat,Kabupaten Mamuju Tengah,Kabupaten,119.5249,-2.0389,open dumping,27.71,72.0,0,150458,7.22,93.02,88.6,8.42,9913,5190.3,8.67
+81.01,Maluku,Kabupaten Maluku Tengah,Kabupaten,129.4692,-3.1186,open dumping,0.0,216.0,0,450384,16.71,97.47,82.53,10.19,12029,12194.1,11.23
+81.02,Maluku,Kabupaten Maluku Tenggara,Kabupaten,132.7342,-5.7883,open dumping,0.77,65.0,0,128774,21.16,104.78,81.94,10.03,9179,4669.57,1.37
+81.03,Maluku,Kabupaten Kepulauan Tanimbar,Kabupaten,131.4229,-7.5699,open dumping,0.12,65.0,0,134167,23.38,115.9,90.64,10.07,7822,3844.22,1.79
+81.04,Maluku,Kabupaten Buru,Kabupaten,126.7303,-3.3684,open dumping,8.15,71.0,0,145909,15.11,100.12,80.1,9.29,12079,3348.3,13.46
+81.05,Maluku,Kabupaten Seram Bagian Timur,Kabupaten,130.39,-3.4162,open dumping,0.0,70.0,0,151788,20.9,104.09,78.76,9.38,10602,3773.4,1.77
+81.06,Maluku,Kabupaten Seram Bagian Barat,Kabupaten,128.4831,-3.1808,open dumping,0.98,109.0,0,233187,21.85,100.1,74.43,9.61,10479,4330.02,6.4
+81.07,Maluku,Kabupaten Kepulauan Aru,Kabupaten,134.5249,-6.1162,open dumping,1.6,56.0,0,112697,23.1,111.33,44.58,9.47,9223,5123.71,3.41
+81.08,Maluku,Kabupaten Maluku Barat Daya,Kabupaten,126.2486,-7.7849,tidak memiliki tpa,0.0,38.0,0,89926,27.65,116.44,89.76,9.53,8165,3437.34,31.63
+81.09,Maluku,Kabupaten Buru Selatan,Kabupaten,126.3524,-3.4884,open dumping,0.0,33.0,0,83587,14.84,104.52,68.88,8.89,9164,1989.95,3.75
+81.71,Maluku,Kota Ambon,Kota,128.196,-3.6558,open dumping,4.41,248.0,19,369797,4.34,94.86,93.57,12.38,16045,21016.49,3.45
+81.72,Maluku,Kota Tual,Kota,132.7716,-5.6147,open dumping,0.38,37.0,0,94992,19.39,106.37,83.77,10.81,8810,3603.92,1.67
+82.01,Maluku Utara,Kabupaten Halmahera Barat,Kabupaten,127.5795,1.368,open dumping,1.24,70.0,0,140416,7.9,115.38,81.56,8.61,9071,3169.6,4.07
+82.02,Maluku Utara,Kabupaten Halmahera Tengah,Kabupaten,128.5779,0.3918,open dumping,4.64,53.0,3,64429,9.16,125.67,89.79,9.45,9741,54961.04,77.42
+82.03,Maluku Utara,Kabupaten Halmahera Utara,Kabupaten,127.8709,1.5978,open dumping,14.34,103.0,0,212742,4.35,110.77,73.37,9.06,9098,7843.97,4.3
+82.04,Maluku Utara,Kabupaten Halmahera Selatan,Kabupaten,127.7004,-1.4957,open dumping,1.01,129.0,0,273020,4.81,108.98,79.39,8.63,8736,30766.41,62.67
+82.05,Maluku Utara,Kabupaten Kepulauan Sula,Kabupaten,125.8375,-1.8541,open dumping,0.0,53.0,0,111795,7.65,118.77,86.36,9.4,8496,3617.08,8.12
+82.06,Maluku Utara,Kabupaten Halmahera Timur,Kabupaten,128.2636,1.0116,open dumping,4.68,50.0,0,101451,10.54,124.48,83.03,9.08,9461,8316.9,1.56
+82.07,Maluku Utara,Kabupaten Pulau Morotai,Kabupaten,128.4551,2.3348,open dumping,3.01,33.0,0,82247,4.49,130.67,65.81,8.11,8076,2195.22,3.29
+82.08,Maluku Utara,Kabupaten Pulau Taliabu,Kabupaten,124.8309,-1.8199,open dumping,0.0,33.0,0,63085,6.63,114.35,73.08,8.38,7780,2276.72,1.28
+82.71,Maluku Utara,Kota Ternate,Kota,127.3423,0.8121,open dumping,5.74,105.0,2,219069,3.34,122.76,98.9,12.19,15294,16572.43,2.13
+82.72,Maluku Utara,Kota Tidore Kepulauan,Kota,127.71,0.3849,controlled landfill,51.64,61.0,7,123454,6.54,115.45,93.44,10.39,9970,4078.61,2.18
+91.01,Papua Selatan,Kabupaten Merauke,Kabupaten,139.9936,-7.8837,tidak terisi,9.26,102.0,1,243628,11.31,149.09,88.37,9.72,11617,21751.97,3.45
+91.02,Papua Pegunungan,Kabupaten Jayawijaya,Kabupaten,138.9413,-4.1047,open dumping,0.0,113.0,0,286601,29.08,242.09,43.7,6.16,8841,12162.37,1.51
+91.03,Papua,Kabupaten Jayapura,Kabupaten,139.9544,-3.0227,open dumping,4.84,102.0,0,176375,13.03,110.79,73.79,10.97,11226,21530.02,4.08
+91.04,Papua Tengah,Kabupaten Nabire,Kabupaten,135.8632,-3.315,open dumping,2.25,71.0,0,178421,22.65,123.34,92.65,10.44,10195,16117.65,1.51
+91.05,Papua,Kabupaten Kepulauan Yapen,Kabupaten,136.3442,-1.7486,open dumping,0.0,46.0,0,121653,28.0,138.67,67.96,9.81,8941,5533.05,3.67
+91.06,Papua,Kabupaten Biak Numfor,Kabupaten,135.9286,-0.9152,open dumping,16.16,60.0,3,144454,25.73,136.23,88.96,10.7,11215,6853.8,3.8
+91.07,Papua Tengah,Kabupaten Puncak Jaya,Kabupaten,137.811,-3.4803,tidak terisi,0.0,118.0,0,239596,35.46,374.59,14.39,4.71,6296,1785.74,0.52
+91.08,Papua Tengah,Kabupaten Paniai,Kabupaten,136.3922,-3.7571,open dumping,0.0,50.0,0,243966,36.31,192.81,25.03,4.83,7824,5633.33,0.32
+91.09,Papua Tengah,Kabupaten Mimika,Kabupaten,136.9529,-4.6114,open dumping,43.75,197.0,0,335373,13.7,118.97,82.56,10.74,12943,131079.58,0.1
+91.10,Papua,Kabupaten Sarmi,Kabupaten,139.2336,-2.5558,tidak terisi,0.0,17.0,0,43846,15.17,155.75,88.52,9.92,8029,4038.74,1.75
+91.12,Papua Pegunungan,Kabupaten Pegunungan Bintang,Kabupaten,140.5223,-4.5116,tidak terisi,0.0,33.0,0,86070,25.87,322.58,17.88,3.72,6356,2740.12,0.08
+91.13,Papua Pegunungan,Kabupaten Yahukimo,Kabupaten,139.4011,-4.4559,tidak terisi,0.0,149.0,0,382349,30.61,187.06,14.36,4.37,6170,3435.11,0.5
+91.14,Papua Pegunungan,Kabupaten Tolikara,Kabupaten,138.4436,-3.3751,tidak terisi,0.0,99.0,0,250038,28.75,291.75,1.13,3.71,5930,2307.79,0.18
+91.15,Papua,Kabupaten Waropen,Kabupaten,136.7435,-2.8032,tidak terisi,0.0,15.0,0,36783,32.6,158.0,81.51,9.5,8356,2598.74,1.08
+91.16,Papua Selatan,Kabupaten Boven Digoel,Kabupaten,140.4299,-6.0392,tidak terisi,0.28,29.0,0,71509,21.96,158.99,70.28,9.44,8982,6176.65,18.22
+91.17,Papua Selatan,Kabupaten Mappi,Kabupaten,139.2877,-6.3296,tidak terisi,0.0,55.0,0,118820,28.46,171.09,38.69,7.42,7511,4108.58,0.49
+91.18,Papua Selatan,Kabupaten Asmat,Kabupaten,138.7853,-5.5481,open dumping,0.0,58.0,0,123246,28.47,167.01,29.65,6.21,6609,3682.97,1.1
+91.19,Papua,Kabupaten Supiori,Kabupaten,135.5785,-0.756,open dumping,0.0,10.0,0,25524,42.56,150.7,81.84,9.68,6896,1311.97,0.48
+91.20,Papua,Kabupaten Mamberamo Raya,Kabupaten,137.7244,-2.4397,tidak terisi,0.0,16.0,0,40887,35.09,196.0,28.79,6.75,5696,2419.65,0.27
+91.21,Papua Pegunungan,Kabupaten Mamberamo Tengah,Kabupaten,139.0695,-3.5766,tidak terisi,0.0,21.0,0,55074,32.2,286.39,6.06,4.09,5282,1670.68,0.07
+91.22,Papua Pegunungan,Kabupaten Yalimo,Kabupaten,139.4094,-3.8376,tidak terisi,0.0,43.0,0,111371,27.35,255.79,24.1,3.91,5364,1848.41,0.06
+91.23,Papua Pegunungan,Kabupaten Lanny Jaya,Kabupaten,138.3461,-4.0098,controlled landfill,90.28,83.0,39,213985,31.59,284.41,5.58,3.88,5185,2760.62,0.05
+91.24,Papua Pegunungan,Kabupaten Nduga,Kabupaten,138.2623,-4.4129,controlled landfill,90.36,45.0,32,116376,32.89,236.24,4.0,2.29,4950,1735.68,0.1
+91.26,Papua Tengah,Kabupaten Dogiyai,Kabupaten,135.6573,-4.0358,tidak terisi,0.0,63.0,0,129273,29.34,180.85,10.94,5.09,7021,1727.31,0.05
+91.27,Papua Tengah,Kabupaten Intan Jaya,Kabupaten,136.72,-3.518,tidak terisi,0.0,72.0,0,147845,39.21,377.9,23.59,3.39,6814,1552.98,0.25
+91.28,Papua Tengah,Kabupaten Deiyai,Kabupaten,136.3645,-4.1853,tidak terisi,0.0,53.0,0,110187,37.29,174.82,20.65,3.42,5898,1842.83,0.3
+91.71,Papua,Kota Jayapura,Kota,140.8129,-2.6739,tidak terisi,0.0,202.0,0,431482,12.03,129.67,75.29,12.13,15898,42211.81,2.38
+92.01,Papua Barat Daya,Kabupaten Sorong,Kabupaten,131.5375,-1.1497,tidak terisi,13.13,52.0,0,125222,25.1,112.28,88.6,9.03,8721,13402.13,44.26
+92.02,Papua Barat,Kabupaten Manokwari,Kabupaten,133.7629,-0.9935,tidak terisi,0.0,104.0,0,211063,17.38,112.94,88.08,9.21,13682,12043.05,4.65
+92.03,Papua Barat,Kabupaten Fakfak,Kabupaten,133.0921,-3.272,tidak terisi,0.32,38.0,0,92700,19.86,126.66,73.59,9.57,8756,6564.6,3.51
+92.04,Papua Barat Daya,Kabupaten Sorong Selatan,Kabupaten,132.1527,-1.669,tidak terisi,0.0,22.0,0,58288,17.66,112.88,48.7,8.36,7345,2454.25,1.98
+92.05,Papua Barat Daya,Kabupaten Raja Ampat,Kabupaten,130.0754,-1.8783,tidak terisi,7.2,29.0,12,73137,16.57,121.37,68.62,8.85,9274,4309.74,0.89
+92.06,Papua Barat,Kabupaten Teluk Bintuni,Kabupaten,133.1598,-2.1816,tidak terisi,0.0,36.0,0,92923,25.34,133.56,75.94,9.09,11120,57214.58,56.29
+92.07,Papua Barat,Kabupaten Teluk Wondama,Kabupaten,134.5714,-2.6341,tidak terisi,0.0,16.0,0,47619,27.57,114.44,59.66,7.87,9367,1923.45,2.41
+92.08,Papua Barat,Kabupaten Kaimana,Kabupaten,134.3149,-3.5216,tidak terisi,0.0,26.0,0,68923,13.83,116.41,80.29,9.22,9854,3200.22,5.51
+92.09,Papua Barat Daya,Kabupaten Tambrauw,Kabupaten,132.8573,-0.8369,tidak terisi,0.0,16.0,0,32755,28.94,123.72,87.15,6.36,5937,331.27,0.66
+92.10,Papua Barat Daya,Kabupaten Maybrat,Kabupaten,132.5606,-1.39,tidak terisi,0.0,19.0,0,50059,29.0,125.1,71.56,7.93,6360,899.8,0.41
+92.11,Papua Barat,Kabupaten Manokwari Selatan,Kabupaten,134.0744,-1.5223,tidak terisi,0.0,16.0,0,40319,26.52,127.6,91.55,7.65,6594,1066.12,1.05
+92.12,Papua Barat,Kabupaten Pegunungan Arfak,Kabupaten,133.7046,-1.2907,tidak terisi,0.0,16.0,0,42914,30.88,158.01,56.9,6.16,6278,385.06,0.17
+92.71,Papua Barat Daya,Kota Sorong,Kota,131.3096,-0.8589,tidak terisi,17.15,172.0,8,306083,13.55,109.45,83.99,11.76,15117,18037.5,5.55
